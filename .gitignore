@@ -3,3 +3,5 @@
 **/.copper/
 *.kicad_prl
 *.lck
+
+/example/
