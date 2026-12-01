@@ -1,4 +1,2299 @@
-(kicad_sch (version 20250114) (generator eeschema) (uuid c856f212-a8d1-408d-813a-bbf2ecb1819c) (paper "A3") (title_block (title "Expansion and indicators") (rev "M1 draft") (company "TAPE"))(lib_symbols (symbol "TAPE:J1_DF52-20S-0_8H_21_" (pin_names (offset 0.762) ) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 5.08 0) (effects (font (size 1.27 1.27))))(property "Value" "J1_DF52-20S-0_8H_21_" (at 0 2.54 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "J1_DF52-20S-0_8H_21__1_1" (rectangle (start -17.78 2.54) (end 17.78 -48.26) (stroke (width 0.254) (type default)) (fill (type background)))(pin passive line (at -22.86 -0.0 0) (length 5.08) (name "1" (effects (font (size 1.05 1.05)))) (number "1" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -5.08 0) (length 5.08) (name "2" (effects (font (size 1.05 1.05)))) (number "2" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -10.16 0) (length 5.08) (name "3" (effects (font (size 1.05 1.05)))) (number "3" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -15.24 0) (length 5.08) (name "4" (effects (font (size 1.05 1.05)))) (number "4" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -20.32 0) (length 5.08) (name "5" (effects (font (size 1.05 1.05)))) (number "5" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -25.4 0) (length 5.08) (name "6" (effects (font (size 1.05 1.05)))) (number "6" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -30.48 0) (length 5.08) (name "7" (effects (font (size 1.05 1.05)))) (number "7" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -35.56 0) (length 5.08) (name "8" (effects (font (size 1.05 1.05)))) (number "8" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -40.64 0) (length 5.08) (name "9" (effects (font (size 1.05 1.05)))) (number "9" (effects (font (size 0.95 0.95)))))(pin passive line (at -22.86 -45.72 0) (length 5.08) (name "10" (effects (font (size 1.05 1.05)))) (number "10" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -0.0 180) (length 5.08) (name "11" (effects (font (size 1.05 1.05)))) (number "11" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -5.08 180) (length 5.08) (name "12" (effects (font (size 1.05 1.05)))) (number "12" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -10.16 180) (length 5.08) (name "13" (effects (font (size 1.05 1.05)))) (number "13" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -15.24 180) (length 5.08) (name "14" (effects (font (size 1.05 1.05)))) (number "14" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -20.32 180) (length 5.08) (name "15" (effects (font (size 1.05 1.05)))) (number "15" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -25.4 180) (length 5.08) (name "16" (effects (font (size 1.05 1.05)))) (number "16" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -30.48 180) (length 5.08) (name "17" (effects (font (size 1.05 1.05)))) (number "17" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -35.56 180) (length 5.08) (name "18" (effects (font (size 1.05 1.05)))) (number "18" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -40.64 180) (length 5.08) (name "19" (effects (font (size 1.05 1.05)))) (number "19" (effects (font (size 0.95 0.95)))))(pin passive line (at 22.86 -45.72 180) (length 5.08) (name "20" (effects (font (size 1.05 1.05)))) (number "20" (effects (font (size 0.95 0.95)))))))
-(symbol "TAPE:LED" (pin_names (offset 0.762) (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 5.08 0) (effects (font (size 1.27 1.27))))(property "Value" "LED" (at 0 2.54 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "LED_1_1" (polyline (pts (xy -1.3 -1.4) (xy -1.3 1.4)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy -1.3 0) (xy 1.3 1.4) (xy 1.3 -1.4) (xy -1.3 0)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 0 1.6) (xy -0.9 2.7) (xy -0.4 2.5)) (stroke (width 0.254) (type default)) (fill (type none)))(polyline (pts (xy 1.1 1.8) (xy 0.2 2.9) (xy 0.7 2.7)) (stroke (width 0.254) (type default)) (fill (type none)))(pin passive line (at -5.08 0 0) (length 3.78) (name "K" (effects (font (size 1.05 1.05)))) (number "1" (effects (font (size 0.95 0.95)))))(pin passive line (at 5.08 0 180) (length 3.78) (name "A" (effects (font (size 1.05 1.05)))) (number "2" (effects (font (size 0.95 0.95)))))))
-(symbol "TAPE:P2_Pico-EZmate_6" (pin_names (offset 0.762) ) (in_bom yes) (on_board yes) (property "Reference" "P" (at 0 5.08 0) (effects (font (size 1.27 1.27))))(property "Value" "P2_Pico-EZmate_6" (at 0 2.54 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "P2_Pico-EZmate_6_1_1" (rectangle (start -10.16 2.54) (end 10.16 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))(pin passive line (at -15.24 -0.0 0) (length 5.08) (name "1" (effects (font (size 1.05 1.05)))) (number "1" (effects (font (size 0.95 0.95)))))(pin passive line (at -15.24 -5.08 0) (length 5.08) (name "2" (effects (font (size 1.05 1.05)))) (number "2" (effects (font (size 0.95 0.95)))))(pin passive line (at -15.24 -10.16 0) (length 5.08) (name "3" (effects (font (size 1.05 1.05)))) (number "3" (effects (font (size 0.95 0.95)))))(pin passive line (at 15.24 -0.0 180) (length 5.08) (name "4" (effects (font (size 1.05 1.05)))) (number "4" (effects (font (size 0.95 0.95)))))(pin passive line (at 15.24 -5.08 180) (length 5.08) (name "5" (effects (font (size 1.05 1.05)))) (number "5" (effects (font (size 0.95 0.95)))))(pin passive line (at 15.24 -10.16 180) (length 5.08) (name "6" (effects (font (size 1.05 1.05)))) (number "6" (effects (font (size 0.95 0.95)))))))
-(symbol "TAPE:Resistor" (pin_names (offset 0.762) (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1.27 1.27))))(property "Value" "Resistor" (at 0 2.54 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "Resistor_1_1" (rectangle (start -2.54 0.9) (end 2.54 -0.9) (stroke (width 0.254) (type default)) (fill (type background)))(pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.05 1.05)))) (number "1" (effects (font (size 0.95 0.95)))))(pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.05 1.05)))) (number "2" (effects (font (size 0.95 0.95))))))))(text "Expansion and indicators" (at 15.24 16.51 0) (effects (font (size 3.6 3.6)) (justify left)) (uuid 0062213c-29bc-4398-8757-dfbf9776b90c))(text "User I/O wiring and indicators • refer to the bank sheets for FPGA package-ball assignments." (at 15.24 23 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid 661a2002-58d4-4a70-9b7a-7701a00af925))(symbol (lib_id "TAPE:LED") (at 74.93 151.13 0) (unit 1) (in_bom yes) (on_board yes) (uuid d8ef9296-313e-40ef-89e1-e824dee3bbe7)(property "Reference" "D8" (at 74.93 145.13 0) (effects (font (size 1.25 1.25))))(property "Value" "Green" (at 74.93 147.53 0) (effects (font (size 1.12 1.12))))(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 74.93 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "APHHS1005CGCK" (at 74.93 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "D8") (unit 1)))))(symbol (lib_id "TAPE:Resistor") (at 114.3 151.13 0) (unit 1) (in_bom yes) (on_board yes) (uuid e8e56209-9d6b-4e1b-8f80-4bd2c7c5ba92)(property "Reference" "R2" (at 114.3 145.13 0) (effects (font (size 1.25 1.25))))(property "Value" "681" (at 114.3 147.53 0) (effects (font (size 1.12 1.12))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 114.3 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "ERJ-2RKF6810X" (at 114.3 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "R2") (unit 1)))))(wire (pts (xy 59.69 151.13) (xy 69.85 151.13)) (stroke (width 0) (type default)) (uuid 13873c44-c384-4d2c-8648-5b600b1faf9b))(global_label "LED_A1" (shape passive) (at 59.69 151.13 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid 450a030f-ad0a-415e-868e-5f438f0c29e9))(wire (pts (xy 80.01 151.13) (xy 93.98 151.13)) (stroke (width 0) (type default)) (uuid c7ed3000-3008-41f5-825b-c798d6c4a251))(wire (pts (xy 93.98 151.13) (xy 109.22 151.13)) (stroke (width 0) (type default)) (uuid feee3c88-d95b-484e-9f50-e85a8627164b))(wire (pts (xy 93.98 151.13) (xy 93.98 148.59)) (stroke (width 0) (type default)) (uuid 47700c8b-c609-4eb4-86ce-e7509fb38014))(junction (at 93.98 151.13) (diameter 0) (color 0 0 0 0) (uuid fc532588-7504-4706-a87e-bb51de685f7d))(global_label "LED8_A" (shape passive) (at 93.98 148.59 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid 2000df25-2d8f-47ca-8231-8904514f92f7))(wire (pts (xy 119.38 151.13) (xy 134.62 151.13)) (stroke (width 0) (type default)) (uuid 90bd22eb-446e-4e59-b993-79d2714fcfa0))(junction (at 134.62 151.13) (diameter 0) (color 0 0 0 0) (uuid 8d8a2964-9004-4281-abf1-1b69f35ce6bf))(global_label "+3V3" (shape passive) (at 134.62 151.13 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid 14fdeb15-d7a0-486a-a619-d60f41bb47af))(symbol (lib_id "TAPE:LED") (at 74.93 163.83 0) (unit 1) (in_bom yes) (on_board yes) (uuid 09fd9726-cd77-42f6-b288-4eee06813593)(property "Reference" "D7" (at 74.93 157.83 0) (effects (font (size 1.25 1.25))))(property "Value" "Green" (at 74.93 160.23 0) (effects (font (size 1.12 1.12))))(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 74.93 163.83 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "APHHS1005CGCK" (at 74.93 163.83 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "D7") (unit 1)))))(symbol (lib_id "TAPE:Resistor") (at 114.3 163.83 0) (unit 1) (in_bom yes) (on_board yes) (uuid 01f5f93d-5633-4952-9b18-01fa43e7487e)(property "Reference" "R17" (at 114.3 157.83 0) (effects (font (size 1.25 1.25))))(property "Value" "681" (at 114.3 160.23 0) (effects (font (size 1.12 1.12))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 114.3 163.83 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "ERJ-2RKF6810X" (at 114.3 163.83 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "R17") (unit 1)))))(wire (pts (xy 59.69 163.83) (xy 69.85 163.83)) (stroke (width 0) (type default)) (uuid 551c4d2f-bd7c-4a69-8e00-22ef89d95305))(global_label "LED_A2" (shape passive) (at 59.69 163.83 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid 87e3b23f-13d2-49c2-839f-8eb2fcf3b769))(wire (pts (xy 80.01 163.83) (xy 93.98 163.83)) (stroke (width 0) (type default)) (uuid 7f77018c-9f9c-49a5-938c-41ec3b483d3e))(wire (pts (xy 93.98 163.83) (xy 109.22 163.83)) (stroke (width 0) (type default)) (uuid 2e20a228-8b5c-4084-bba0-ac9b501a64e5))(wire (pts (xy 93.98 163.83) (xy 93.98 161.29)) (stroke (width 0) (type default)) (uuid 910882ea-3bc8-4be2-a2cd-84b45eda20fd))(junction (at 93.98 163.83) (diameter 0) (color 0 0 0 0) (uuid 2417f4da-ee9e-4312-a231-cc8d6f1ba04f))(global_label "LED7_A" (shape passive) (at 93.98 161.29 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid 0c156b36-9950-447b-a456-1a2082130198))(wire (pts (xy 119.38 163.83) (xy 134.62 163.83)) (stroke (width 0) (type default)) (uuid 6272cdfa-d591-4654-a4fb-5b8f2beb1c08))(wire (pts (xy 134.62 151.13) (xy 134.62 163.83)) (stroke (width 0) (type default)) (uuid 8ec84ff1-b5d2-4947-8031-2b0d896b8cdd))(junction (at 134.62 163.83) (diameter 0) (color 0 0 0 0) (uuid ccbeef19-3881-4857-8a10-7814ac20d222))(symbol (lib_id "TAPE:LED") (at 74.93 176.53 0) (unit 1) (in_bom yes) (on_board yes) (uuid 0e075b10-ec2d-46d5-a0f4-e7b6d1902996)(property "Reference" "D6" (at 74.93 170.53 0) (effects (font (size 1.25 1.25))))(property "Value" "Green" (at 74.93 172.93 0) (effects (font (size 1.12 1.12))))(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 74.93 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "APHHS1005CGCK" (at 74.93 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "D6") (unit 1)))))(symbol (lib_id "TAPE:Resistor") (at 114.3 176.53 0) (unit 1) (in_bom yes) (on_board yes) (uuid a134ec3c-39d7-4d13-83ca-de9855087d77)(property "Reference" "R23" (at 114.3 170.53 0) (effects (font (size 1.25 1.25))))(property "Value" "681" (at 114.3 172.93 0) (effects (font (size 1.12 1.12))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 114.3 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "ERJ-2RKF6810X" (at 114.3 176.53 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "R23") (unit 1)))))(wire (pts (xy 59.69 176.53) (xy 69.85 176.53)) (stroke (width 0) (type default)) (uuid 9d1d4138-c748-47e0-a025-00b641ad6b74))(global_label "LED_A3" (shape passive) (at 59.69 176.53 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid 027f9031-bd0b-43b5-a32d-57ae3866913d))(wire (pts (xy 80.01 176.53) (xy 93.98 176.53)) (stroke (width 0) (type default)) (uuid e58b7282-cf4d-4c9b-877b-fef760edd293))(wire (pts (xy 93.98 176.53) (xy 109.22 176.53)) (stroke (width 0) (type default)) (uuid 367c5482-885a-453b-b427-3137ae8625c1))(wire (pts (xy 93.98 176.53) (xy 93.98 173.99)) (stroke (width 0) (type default)) (uuid f7a374df-1311-442f-a560-7784a052fc55))(junction (at 93.98 176.53) (diameter 0) (color 0 0 0 0) (uuid ac138a7a-45e8-42fe-b0e0-e0ec4983b936))(global_label "LED6_A" (shape passive) (at 93.98 173.99 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid ae977e72-be66-422d-85f5-2759d5f952b2))(wire (pts (xy 119.38 176.53) (xy 134.62 176.53)) (stroke (width 0) (type default)) (uuid 9538e4c5-ca30-4a56-b7dc-5f168aa5300b))(wire (pts (xy 134.62 163.83) (xy 134.62 176.53)) (stroke (width 0) (type default)) (uuid f96896b4-5123-43a4-a4e1-ecd39d4489b0))(junction (at 134.62 176.53) (diameter 0) (color 0 0 0 0) (uuid 8349687e-ccbe-40ec-9e8b-b328c2825ddb))(symbol (lib_id "TAPE:LED") (at 74.93 189.23 0) (unit 1) (in_bom yes) (on_board yes) (uuid 3c7bc2e1-b77d-4b56-bde2-f6d7124d59b4)(property "Reference" "D5" (at 74.93 183.23 0) (effects (font (size 1.25 1.25))))(property "Value" "Green" (at 74.93 185.63 0) (effects (font (size 1.12 1.12))))(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 74.93 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "APHHS1005CGCK" (at 74.93 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "D5") (unit 1)))))(symbol (lib_id "TAPE:Resistor") (at 114.3 189.23 0) (unit 1) (in_bom yes) (on_board yes) (uuid 2e04cc69-f274-4ef1-9a49-bfe9e7bbc6a5)(property "Reference" "R24" (at 114.3 183.23 0) (effects (font (size 1.25 1.25))))(property "Value" "681" (at 114.3 185.63 0) (effects (font (size 1.12 1.12))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 114.3 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "ERJ-2RKF6810X" (at 114.3 189.23 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "R24") (unit 1)))))(wire (pts (xy 59.69 189.23) (xy 69.85 189.23)) (stroke (width 0) (type default)) (uuid 14f4aab8-480a-4089-8b7e-a398ebdb8337))(global_label "LED_A4" (shape passive) (at 59.69 189.23 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid c43a752d-facf-4f77-b4e4-024e6fe354e7))(wire (pts (xy 80.01 189.23) (xy 93.98 189.23)) (stroke (width 0) (type default)) (uuid d5a1f351-10d9-4398-9981-88e19d2a7e9c))(wire (pts (xy 93.98 189.23) (xy 109.22 189.23)) (stroke (width 0) (type default)) (uuid 5b4f54ce-5cad-4dbd-b041-c6d3cc623644))(wire (pts (xy 93.98 189.23) (xy 93.98 186.69)) (stroke (width 0) (type default)) (uuid 58b028bf-5a28-4f26-a482-bf3fc595223b))(junction (at 93.98 189.23) (diameter 0) (color 0 0 0 0) (uuid 344d4193-0328-411b-9146-1a5df63e4cc2))(global_label "LED5_A" (shape passive) (at 93.98 186.69 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid 77f1456f-cd0f-4549-9d5e-c93880aaa809))(wire (pts (xy 119.38 189.23) (xy 134.62 189.23)) (stroke (width 0) (type default)) (uuid 49b68913-5452-402a-8898-3de3bce497e0))(wire (pts (xy 134.62 176.53) (xy 134.62 189.23)) (stroke (width 0) (type default)) (uuid 56f6fdca-e5b0-43a4-989c-66a01c227cc6))(symbol (lib_id "TAPE:J1_DF52-20S-0_8H_21_") (at 87.63 52.07 0) (unit 1) (in_bom yes) (on_board yes) (uuid 0a522c7b-f573-4202-9532-523bdf5ccf0f)(property "Reference" "J1" (at 87.63 44.27 0) (effects (font (size 1.25 1.25))))(property "Value" "DF52-20S-0.8H(21)" (at 87.63 46.67 0) (effects (font (size 1.12 1.12))))(property "Footprint" "TAPE:Hirose_DF52-20S-0.8H" (at 87.63 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "DF52-20S-0.8H(21)" (at 87.63 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "J1") (unit 1)))))(wire (pts (xy 64.77 52.07) (xy 62.23 52.07)) (stroke (width 0) (type default)) (uuid 6af227f8-524f-4bde-9ed9-9d11104e4106))(global_label "+3V3" (shape passive) (at 62.23 52.07 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 82c1e250-7def-41f9-9e2f-f99d0c5f523c))(wire (pts (xy 64.77 57.15) (xy 62.23 57.15)) (stroke (width 0) (type default)) (uuid f8842cc9-3d80-4b30-ba3d-996c6a2fa646))(global_label "+3V3" (shape passive) (at 62.23 57.15 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 6f4fac85-40eb-4fc5-8516-7ad9b9aae918))(wire (pts (xy 64.77 62.23) (xy 62.23 62.23)) (stroke (width 0) (type default)) (uuid 1fd99a7b-0d51-46f8-b7fc-517292c16731))(global_label "DIO3_N" (shape passive) (at 62.23 62.23 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid a2dcee86-7045-49be-8271-3c7c169525b7))(wire (pts (xy 64.77 67.31) (xy 62.23 67.31)) (stroke (width 0) (type default)) (uuid 794d48fc-9db9-4a27-a6ab-f2e84ee4d80a))(global_label "DIO3_P" (shape passive) (at 62.23 67.31 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid aba4fe49-0317-4417-8188-2f0e35f1d31e))(wire (pts (xy 64.77 72.39) (xy 62.23 72.39)) (stroke (width 0) (type default)) (uuid 6ebea432-1b0f-46fb-aaa8-d397948d4b39))(global_label "GND_DIGITAL" (shape passive) (at 62.23 72.39 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 9c7c47c3-1a8e-4a08-901f-9a9e01d18a93))(wire (pts (xy 64.77 77.47) (xy 62.23 77.47)) (stroke (width 0) (type default)) (uuid 59bbc223-16ec-432d-b9d6-974eee198f13))(global_label "DIO1_N" (shape passive) (at 62.23 77.47 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 37c16da1-b418-48a1-8d05-e68f95b6d00a))(wire (pts (xy 64.77 82.55) (xy 62.23 82.55)) (stroke (width 0) (type default)) (uuid 8313e2f5-89f8-4b1b-8bcc-6725dfca5459))(global_label "DIO1_P" (shape passive) (at 62.23 82.55 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 20181d11-ad80-4e54-98c3-3c796198e864))(wire (pts (xy 64.77 87.63) (xy 62.23 87.63)) (stroke (width 0) (type default)) (uuid 96ae8f02-59a9-4b6d-9e7c-44506acf14a0))(global_label "GND_DIGITAL" (shape passive) (at 62.23 87.63 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 080ccfe9-b912-4ca9-ae9a-69ca843876e5))(wire (pts (xy 64.77 92.71) (xy 62.23 92.71)) (stroke (width 0) (type default)) (uuid 3a2d15f8-92b0-4fba-9788-0f6c60659eb6))(global_label "DIO2_P" (shape passive) (at 62.23 92.71 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 60eb0d7c-5622-4559-8157-4caaabee8f30))(wire (pts (xy 64.77 97.79) (xy 62.23 97.79)) (stroke (width 0) (type default)) (uuid 2643733d-6c9b-4bbe-b32e-0c6bc6ae256b))(global_label "DIO2_N" (shape passive) (at 62.23 97.79 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid df07e2d4-cab7-4ca1-b9e2-18d8a405b2a4))(wire (pts (xy 110.49 52.07) (xy 113.03 52.07)) (stroke (width 0) (type default)) (uuid 9aeb21eb-ca7b-412d-8c39-12b204611f4e))(global_label "GND_DIGITAL" (shape passive) (at 113.03 52.07 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 6d2d7c0b-ef80-4646-b44e-3af4c507fe5c))(wire (pts (xy 110.49 57.15) (xy 113.03 57.15)) (stroke (width 0) (type default)) (uuid 115ee64b-0cf9-4959-9afb-b3677a5af233))(global_label "DIO4_P" (shape passive) (at 113.03 57.15 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 48b36d77-9891-437c-bf20-c7c656c461bd))(wire (pts (xy 110.49 62.23) (xy 113.03 62.23)) (stroke (width 0) (type default)) (uuid ce591eaf-ec6e-4fca-9af8-99ba67033240))(global_label "DIO4_N" (shape passive) (at 113.03 62.23 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 8820b780-3223-4dcd-a284-d3d1b82542b7))(wire (pts (xy 110.49 67.31) (xy 113.03 67.31)) (stroke (width 0) (type default)) (uuid d34e1c98-9447-424d-aaa9-314dcc675659))(global_label "GND_DIGITAL" (shape passive) (at 113.03 67.31 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 9a0223a3-6c23-4238-a516-19652ed0b468))(wire (pts (xy 110.49 72.39) (xy 113.03 72.39)) (stroke (width 0) (type default)) (uuid 4cac27c2-20a8-468e-aa97-d06a0647080b))(global_label "AIO2_P" (shape passive) (at 113.03 72.39 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid df972b60-6c32-4fb9-859b-cfa7d32202db))(wire (pts (xy 110.49 77.47) (xy 113.03 77.47)) (stroke (width 0) (type default)) (uuid f39f3fa4-5255-403e-af80-3e530696e120))(global_label "AIO2_N" (shape passive) (at 113.03 77.47 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 82aae4e5-d753-42cd-9143-fb6918b1d69d))(wire (pts (xy 110.49 82.55) (xy 113.03 82.55)) (stroke (width 0) (type default)) (uuid 927ddd09-1cbc-4ffe-85a1-d98f2e137932))(global_label "GND_DIGITAL" (shape passive) (at 113.03 82.55 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid fef93505-d186-43ed-9ddc-87f451877c80))(wire (pts (xy 110.49 87.63) (xy 113.03 87.63)) (stroke (width 0) (type default)) (uuid 18c4c5db-b529-4712-996a-8f955dc61037))(global_label "AIO1_P" (shape passive) (at 113.03 87.63 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 56793340-9a55-421b-b0f7-2da08abf65ab))(wire (pts (xy 110.49 92.71) (xy 113.03 92.71)) (stroke (width 0) (type default)) (uuid b4267642-800e-43ac-9a18-46671aebd528))(global_label "AIO1_N" (shape passive) (at 113.03 92.71 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 5beb2630-8316-403f-96b3-32292500f6bf))(wire (pts (xy 110.49 97.79) (xy 113.03 97.79)) (stroke (width 0) (type default)) (uuid 8c063348-9cb7-4158-a1fc-55b38b82fe6f))(global_label "GND_DIGITAL" (shape passive) (at 113.03 97.79 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid c492a2de-b0df-4fe1-8b31-23b37c0331d8))(symbol (lib_id "TAPE:P2_Pico-EZmate_6") (at 240.03 52.07 0) (unit 1) (in_bom yes) (on_board yes) (uuid f4bc7ad6-30cb-4d2f-bbdd-c10a57810228)(property "Reference" "P2" (at 240.03 44.27 0) (effects (font (size 1.25 1.25))))(property "Value" "Pico-EZmate 6" (at 240.03 46.67 0) (effects (font (size 1.12 1.12))))(property "Footprint" "TAPE:Molex_78171-5006" (at 240.03 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "78171-5006" (at 240.03 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "P2") (unit 1)))))(wire (pts (xy 224.79 52.07) (xy 222.25 52.07)) (stroke (width 0) (type default)) (uuid 1f7bd52d-4f3c-4f33-98d1-d75e069b1a59))(global_label "GND_DIGITAL" (shape passive) (at 222.25 52.07 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 18c5f716-b7ca-40da-acd6-4407182bc8c7))(wire (pts (xy 224.79 57.15) (xy 222.25 57.15)) (stroke (width 0) (type default)) (uuid 4fb144b1-929d-4372-827b-cb5e47d9318d))(global_label "AIO2_P" (shape passive) (at 222.25 57.15 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 9dce8796-9349-46fa-9181-f2b5d9e3f927))(wire (pts (xy 224.79 62.23) (xy 222.25 62.23)) (stroke (width 0) (type default)) (uuid 8f8857b9-8d73-40fe-8040-2dfd0b34bee1))(global_label "AIO2_N" (shape passive) (at 222.25 62.23 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid 2e409028-81d8-46ac-88e4-da545fccb3b5))(wire (pts (xy 255.27 52.07) (xy 257.81 52.07)) (stroke (width 0) (type default)) (uuid 58e55d7c-c661-4ee6-8413-1609c7cc95c6))(global_label "AIO1_P" (shape passive) (at 257.81 52.07 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 1b177b70-ebd2-4a58-a22c-9a8378ce1c13))(wire (pts (xy 255.27 57.15) (xy 257.81 57.15)) (stroke (width 0) (type default)) (uuid b311e855-8526-4f12-886f-cdf98f638275))(global_label "AIO1_N" (shape passive) (at 257.81 57.15 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid 3e003295-c711-45ec-9125-042a0e75b5c9))(wire (pts (xy 255.27 62.23) (xy 257.81 62.23)) (stroke (width 0) (type default)) (uuid c427bd78-2569-457c-9c0c-7d46e55b3b06))(global_label "+3V3" (shape passive) (at 257.81 62.23 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid fad4d8bb-9d0d-434e-8f3a-7b3ed11c7fce))(text "Expansion header" (at 36.83 36.83 0) (effects (font (size 2.15 2.15)) (justify left)) (uuid 1f425160-6e46-40f1-b1d3-4c870e5a39fd))(text "Duplicated analog I/O" (at 195.58 36.83 0) (effects (font (size 2.15 2.15)) (justify left)) (uuid 370d04f3-0462-4dc3-81cb-808f74dc3f7a))(text "User LEDs  /  active low" (at 36.83 132.08 0) (effects (font (size 2.15 2.15)) (justify left)) (uuid bffbcf75-2a1e-479f-9dd7-71908dd2acca))(text "Core temperature monitor" (at 195.58 132.08 0) (effects (font (size 2.15 2.15)) (justify left)) (uuid b8fa353b-80e3-41a0-a2d5-6a57b327d59a))(symbol (lib_id "TAPE:Resistor") (at 226.06 153.67 0) (unit 1) (in_bom yes) (on_board yes) (uuid d553f039-06ad-4722-bc88-2305e2ab2e00)(property "Reference" "R31" (at 226.06 147.67 0) (effects (font (size 1.25 1.25))))(property "Value" "10K 1%" (at 226.06 150.07 0) (effects (font (size 1.12 1.12))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 226.06 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "RC1005F103CS" (at 226.06 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "R31") (unit 1)))))(symbol (lib_id "TAPE:Resistor") (at 269.24 153.67 0) (unit 1) (in_bom yes) (on_board yes) (uuid fc97abfc-5b2d-4f62-af13-8039b85116a1)(property "Reference" "R30" (at 269.24 147.67 0) (effects (font (size 1.25 1.25))))(property "Value" "10K 1%" (at 269.24 150.07 0) (effects (font (size 1.12 1.12))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 269.24 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "MPN" "RC1005F103CS" (at 269.24 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "TAPE" (path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad" (reference "R30") (unit 1)))))(wire (pts (xy 207.01 153.67) (xy 220.98 153.67)) (stroke (width 0) (type default)) (uuid 020f306e-4300-4394-9327-7275f652feaa))(global_label "GND_DIGITAL" (shape passive) (at 207.01 153.67 180) (effects (font (size 1.12 1.12)) (justify right)) (uuid 523469c3-c7a3-491e-92f3-4c0a57402df4))(wire (pts (xy 231.14 153.67) (xy 247.65 153.67)) (stroke (width 0) (type default)) (uuid 76daa2f2-2d26-4057-88ec-ca10aeff089b))(wire (pts (xy 247.65 153.67) (xy 264.16 153.67)) (stroke (width 0) (type default)) (uuid b8c5e168-f9f9-4457-9c7f-e9afff29582e))(wire (pts (xy 247.65 153.67) (xy 247.65 151.13)) (stroke (width 0) (type default)) (uuid 903a209c-389c-4d30-a9cc-9afb72360f88))(junction (at 247.65 153.67) (diameter 0) (color 0 0 0 0) (uuid 063b34a4-80d6-463c-aa63-1b56196389fd))(global_label "TMON_ADC" (shape passive) (at 247.65 151.13 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid 5e8766bf-c20a-4205-981e-cc67275287a9))(wire (pts (xy 274.32 153.67) (xy 289.56 153.67)) (stroke (width 0) (type default)) (uuid 48dca04f-60a0-4631-acc1-4a0320b94676))(global_label "TMON_CORE" (shape passive) (at 289.56 153.67 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid 411907b2-fc79-4daa-98f5-12604b4c7384))(text "Board temperature = (2 × VADC − 0.5 V) / (10 mV/°C)." (at 195.58 168.91 0) (effects (font (size 1.45 1.45)) (justify left)) (uuid 7ecb7cf8-a0e5-4343-abca-be61823c2a8e)))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c856f212-a8d1-408d-813a-bbf2ecb1819c")
+	(paper "A3")
+	(title_block
+		(title "Expansion and indicators")
+		(rev "M1 draft")
+		(company "TAPE")
+	)
+	(lib_symbols
+		(symbol "TAPE:LED"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(polyline
+					(pts
+						(xy -1.3 0) (xy 1.3 1.4) (xy 1.3 -1.4) (xy -1.3 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.3 -1.4) (xy -1.3 1.4)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.6) (xy -0.9 2.7) (xy -0.4 2.5)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.1 1.8) (xy 0.2 2.9) (xy 0.7 2.7)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.78)
+					(name "K"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.78)
+					(name "A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TAPE:P2_Pico-EZmate_6"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "P"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "P2_Pico-EZmate_6"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "P2_Pico-EZmate_6_1_1"
+				(rectangle
+					(start -10.16 2.54)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -10.16 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TAPE:Resistor"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Resistor"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Resistor_1_1"
+				(rectangle
+					(start -2.54 0.9)
+					(end 2.54 -0.9)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Expansion and indicators"
+		(exclude_from_sim no)
+		(at 15.24 16.51 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+			)
+			(justify left)
+		)
+		(uuid "0062213c-29bc-4398-8757-dfbf9776b90c")
+	)
+	(text "Expansion header"
+		(exclude_from_sim no)
+		(at 36.83 36.83 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+			)
+			(justify left)
+		)
+		(uuid "1f425160-6e46-40f1-b1d3-4c870e5a39fd")
+	)
+	(text "Duplicated analog I/O"
+		(exclude_from_sim no)
+		(at 195.58 36.83 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+			)
+			(justify left)
+		)
+		(uuid "370d04f3-0462-4dc3-81cb-808f74dc3f7a")
+	)
+	(text "User I/O wiring and indicators • refer to the bank sheets for FPGA package-ball assignments."
+		(exclude_from_sim no)
+		(at 15.24 23 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "661a2002-58d4-4a70-9b7a-7701a00af925")
+	)
+	(text "Board temperature = (2 × VADC − 0.5 V) / (10 mV/°C)."
+		(exclude_from_sim no)
+		(at 195.58 168.91 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "7ecb7cf8-a0e5-4343-abca-be61823c2a8e")
+	)
+	(text "Core temperature monitor"
+		(exclude_from_sim no)
+		(at 195.58 132.08 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+			)
+			(justify left)
+		)
+		(uuid "b8fa353b-80e3-41a0-a2d5-6a57b327d59a")
+	)
+	(text "User LEDs  /  active low"
+		(exclude_from_sim no)
+		(at 36.83 132.08 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+			)
+			(justify left)
+		)
+		(uuid "bffbcf75-2a1e-479f-9dd7-71908dd2acca")
+	)
+	(junction
+		(at 247.65 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "063b34a4-80d6-463c-aa63-1b56196389fd")
+	)
+	(junction
+		(at 93.98 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2417f4da-ee9e-4312-a231-cc8d6f1ba04f")
+	)
+	(junction
+		(at 93.98 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "344d4193-0328-411b-9146-1a5df63e4cc2")
+	)
+	(junction
+		(at 134.62 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8349687e-ccbe-40ec-9e8b-b328c2825ddb")
+	)
+	(junction
+		(at 93.98 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac138a7a-45e8-42fe-b0e0-e0ec4983b936")
+	)
+	(junction
+		(at 134.62 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ccbeef19-3881-4857-8a10-7814ac20d222")
+	)
+	(junction
+		(at 93.98 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc532588-7504-4706-a87e-bb51de685f7d")
+	)
+	(wire
+		(pts
+			(xy 207.01 153.67) (xy 220.98 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "020f306e-4300-4394-9327-7275f652feaa")
+	)
+	(wire
+		(pts
+			(xy 59.69 151.13) (xy 69.85 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13873c44-c384-4d2c-8648-5b600b1faf9b")
+	)
+	(wire
+		(pts
+			(xy 59.69 189.23) (xy 69.85 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14f4aab8-480a-4089-8b7e-a398ebdb8337")
+	)
+	(wire
+		(pts
+			(xy 224.79 52.07) (xy 222.25 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f7bd52d-4f3c-4f33-98d1-d75e069b1a59")
+	)
+	(wire
+		(pts
+			(xy 93.98 163.83) (xy 109.22 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e20a228-8b5c-4084-bba0-ac9b501a64e5")
+	)
+	(wire
+		(pts
+			(xy 93.98 176.53) (xy 109.22 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "367c5482-885a-453b-b427-3137ae8625c1")
+	)
+	(wire
+		(pts
+			(xy 93.98 151.13) (xy 93.98 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47700c8b-c609-4eb4-86ce-e7509fb38014")
+	)
+	(wire
+		(pts
+			(xy 274.32 153.67) (xy 289.56 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48dca04f-60a0-4631-acc1-4a0320b94676")
+	)
+	(wire
+		(pts
+			(xy 119.38 189.23) (xy 134.62 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49b68913-5452-402a-8898-3de3bce497e0")
+	)
+	(wire
+		(pts
+			(xy 224.79 57.15) (xy 222.25 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb144b1-929d-4372-827b-cb5e47d9318d")
+	)
+	(wire
+		(pts
+			(xy 59.69 163.83) (xy 69.85 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551c4d2f-bd7c-4a69-8e00-22ef89d95305")
+	)
+	(wire
+		(pts
+			(xy 134.62 176.53) (xy 134.62 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f6fdca-e5b0-43a4-989c-66a01c227cc6")
+	)
+	(wire
+		(pts
+			(xy 93.98 189.23) (xy 93.98 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58b028bf-5a28-4f26-a482-bf3fc595223b")
+	)
+	(wire
+		(pts
+			(xy 255.27 52.07) (xy 257.81 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58e55d7c-c661-4ee6-8413-1609c7cc95c6")
+	)
+	(wire
+		(pts
+			(xy 93.98 189.23) (xy 109.22 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4f54ce-5cad-4dbd-b041-c6d3cc623644")
+	)
+	(wire
+		(pts
+			(xy 119.38 163.83) (xy 134.62 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6272cdfa-d591-4654-a4fb-5b8f2beb1c08")
+	)
+	(wire
+		(pts
+			(xy 231.14 153.67) (xy 247.65 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76daa2f2-2d26-4057-88ec-ca10aeff089b")
+	)
+	(wire
+		(pts
+			(xy 80.01 163.83) (xy 93.98 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f77018c-9f9c-49a5-938c-41ec3b483d3e")
+	)
+	(wire
+		(pts
+			(xy 134.62 151.13) (xy 134.62 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ec84ff1-b5d2-4947-8031-2b0d896b8cdd")
+	)
+	(wire
+		(pts
+			(xy 224.79 62.23) (xy 222.25 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f8857b9-8d73-40fe-8040-2dfd0b34bee1")
+	)
+	(wire
+		(pts
+			(xy 247.65 153.67) (xy 247.65 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "903a209c-389c-4d30-a9cc-9afb72360f88")
+	)
+	(wire
+		(pts
+			(xy 119.38 151.13) (xy 134.62 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90bd22eb-446e-4e59-b993-79d2714fcfa0")
+	)
+	(wire
+		(pts
+			(xy 93.98 163.83) (xy 93.98 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "910882ea-3bc8-4be2-a2cd-84b45eda20fd")
+	)
+	(wire
+		(pts
+			(xy 119.38 176.53) (xy 134.62 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9538e4c5-ca30-4a56-b7dc-5f168aa5300b")
+	)
+	(wire
+		(pts
+			(xy 59.69 176.53) (xy 69.85 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d1d4138-c748-47e0-a025-00b641ad6b74")
+	)
+	(wire
+		(pts
+			(xy 255.27 57.15) (xy 257.81 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b311e855-8526-4f12-886f-cdf98f638275")
+	)
+	(wire
+		(pts
+			(xy 247.65 153.67) (xy 264.16 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8c5e168-f9f9-4457-9c7f-e9afff29582e")
+	)
+	(wire
+		(pts
+			(xy 255.27 62.23) (xy 257.81 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c427bd78-2569-457c-9c0c-7d46e55b3b06")
+	)
+	(wire
+		(pts
+			(xy 80.01 151.13) (xy 93.98 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7ed3000-3008-41f5-825b-c798d6c4a251")
+	)
+	(wire
+		(pts
+			(xy 80.01 189.23) (xy 93.98 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a1f351-10d9-4398-9981-88e19d2a7e9c")
+	)
+	(wire
+		(pts
+			(xy 80.01 176.53) (xy 93.98 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e58b7282-cf4d-4c9b-877b-fef760edd293")
+	)
+	(wire
+		(pts
+			(xy 93.98 176.53) (xy 93.98 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7a374df-1311-442f-a560-7784a052fc55")
+	)
+	(wire
+		(pts
+			(xy 134.62 163.83) (xy 134.62 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f96896b4-5123-43a4-a4e1-ecd39d4489b0")
+	)
+	(wire
+		(pts
+			(xy 93.98 151.13) (xy 109.22 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feee3c88-d95b-484e-9f50-e85a8627164b")
+	)
+	(global_label "LED_A3"
+		(shape passive)
+		(at 59.69 176.53 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "027f9031-bd0b-43b5-a32d-57ae3866913d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED7_A"
+		(shape passive)
+		(at 93.98 161.29 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "0c156b36-9950-447b-a456-1a2082130198")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape passive)
+		(at 134.62 151.13 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "14fdeb15-d7a0-486a-a619-d60f41bb47af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 134.62 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND_DIGITAL"
+		(shape passive)
+		(at 222.25 52.07 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "18c5f716-b7ca-40da-acd6-4407182bc8c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.25 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AIO1_P"
+		(shape passive)
+		(at 257.81 52.07 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "1b177b70-ebd2-4a58-a22c-9a8378ce1c13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED8_A"
+		(shape passive)
+		(at 93.98 148.59 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "2000df25-2d8f-47ca-8231-8904514f92f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AIO2_N"
+		(shape passive)
+		(at 222.25 62.23 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "2e409028-81d8-46ac-88e4-da545fccb3b5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.25 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AIO1_N"
+		(shape passive)
+		(at 257.81 57.15 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "3e003295-c711-45ec-9125-042a0e75b5c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "TMON_CORE"
+		(shape passive)
+		(at 289.56 153.67 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "411907b2-fc79-4daa-98f5-12604b4c7384")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 289.56 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED_A1"
+		(shape passive)
+		(at 59.69 151.13 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "450a030f-ad0a-415e-868e-5f438f0c29e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND_DIGITAL"
+		(shape passive)
+		(at 207.01 153.67 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "523469c3-c7a3-491e-92f3-4c0a57402df4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 207.01 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "TMON_ADC"
+		(shape passive)
+		(at 247.65 151.13 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "5e8766bf-c20a-4205-981e-cc67275287a9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 247.65 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED5_A"
+		(shape passive)
+		(at 93.98 186.69 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "77f1456f-cd0f-4549-9d5e-c93880aaa809")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED_A2"
+		(shape passive)
+		(at 59.69 163.83 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "87e3b23f-13d2-49c2-839f-8eb2fcf3b769")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AIO2_P"
+		(shape passive)
+		(at 222.25 57.15 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9dce8796-9349-46fa-9181-f2b5d9e3f927")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.25 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED6_A"
+		(shape passive)
+		(at 93.98 173.99 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "ae977e72-be66-422d-85f5-2759d5f952b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED_A4"
+		(shape passive)
+		(at 59.69 189.23 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "c43a752d-facf-4f77-b4e4-024e6fe354e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape passive)
+		(at 257.81 62.23 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "fad4d8bb-9d0d-434e-8f3a-7b3ed11c7fce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:Resistor")
+		(at 114.3 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01f5f93d-5633-4952-9b18-01fa43e7487e")
+		(property "Reference" "R17"
+			(at 114.3 157.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "681"
+			(at 114.3 160.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 114.3 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-2RKF6810X"
+			(at 114.3 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d90ce67d-136e-45ea-980f-55dd22e1392e")
+		)
+		(pin "2"
+			(uuid "35a054e2-9195-418b-a626-4ebc4bb96d07")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:LED")
+		(at 74.93 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09fd9726-cd77-42f6-b288-4eee06813593")
+		(property "Reference" "D7"
+			(at 74.93 157.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "Green"
+			(at 74.93 160.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 74.93 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "APHHS1005CGCK"
+			(at 74.93 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a577fdca-e061-4b29-a471-ff158dc70557")
+		)
+		(pin "2"
+			(uuid "7f19ee9f-4b65-4ad2-90f0-542f53a8aa39")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:LED")
+		(at 74.93 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e075b10-ec2d-46d5-a0f4-e7b6d1902996")
+		(property "Reference" "D6"
+			(at 74.93 170.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "Green"
+			(at 74.93 172.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 74.93 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "APHHS1005CGCK"
+			(at 74.93 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99c95d33-5ffc-46c0-91ef-6b95d4a6c375")
+		)
+		(pin "2"
+			(uuid "4db67040-d576-49d2-90c6-539709ec665b")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:Resistor")
+		(at 114.3 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2e04cc69-f274-4ef1-9a49-bfe9e7bbc6a5")
+		(property "Reference" "R24"
+			(at 114.3 183.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "681"
+			(at 114.3 185.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 114.3 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-2RKF6810X"
+			(at 114.3 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55535b42-b6ad-442f-9966-885bbfaaa88a")
+		)
+		(pin "2"
+			(uuid "1122c6fb-ec8c-4c8d-ab9a-a9217d884823")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:LED")
+		(at 74.93 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3c7bc2e1-b77d-4b56-bde2-f6d7124d59b4")
+		(property "Reference" "D5"
+			(at 74.93 183.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "Green"
+			(at 74.93 185.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 74.93 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "APHHS1005CGCK"
+			(at 74.93 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c9703c7-f40e-4576-9d51-9d3efdafdbdf")
+		)
+		(pin "2"
+			(uuid "2be225c5-6a30-4316-86f0-9aa60300bb6c")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:Resistor")
+		(at 114.3 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a134ec3c-39d7-4d13-83ca-de9855087d77")
+		(property "Reference" "R23"
+			(at 114.3 170.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "681"
+			(at 114.3 172.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 114.3 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-2RKF6810X"
+			(at 114.3 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f3a1358-26ce-44cf-b6b0-394b6ebf5212")
+		)
+		(pin "2"
+			(uuid "0151ac0c-93ab-4ddd-a410-68bca06f5dd2")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:Resistor")
+		(at 226.06 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d553f039-06ad-4722-bc88-2305e2ab2e00")
+		(property "Reference" "R31"
+			(at 226.06 147.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "10K 1%"
+			(at 226.06 150.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 226.06 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC1005F103CS"
+			(at 226.06 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0567d272-12af-49ba-876d-7e20394f70d4")
+		)
+		(pin "2"
+			(uuid "1c82db5f-9c49-4271-b7b1-b42709c78d7d")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:LED")
+		(at 74.93 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8ef9296-313e-40ef-89e1-e824dee3bbe7")
+		(property "Reference" "D8"
+			(at 74.93 145.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "Green"
+			(at 74.93 147.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(at 74.93 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "APHHS1005CGCK"
+			(at 74.93 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1a7851a-8cf7-4dfe-94fe-d86e6380ea9a")
+		)
+		(pin "2"
+			(uuid "2b4c7b16-b461-47dc-8ccf-4882185cf105")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:Resistor")
+		(at 114.3 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8e56209-9d6b-4e1b-8f80-4bd2c7c5ba92")
+		(property "Reference" "R2"
+			(at 114.3 145.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "681"
+			(at 114.3 147.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 114.3 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ-2RKF6810X"
+			(at 114.3 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f0787214-08ad-48cc-b8d5-2bd48d9e3acd")
+		)
+		(pin "1"
+			(uuid "ef4ab28c-c7c8-4616-8b38-d0b81667068c")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:P2_Pico-EZmate_6")
+		(at 240.03 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4bc7ad6-30cb-4d2f-bbdd-c10a57810228")
+		(property "Reference" "P2"
+			(at 240.03 44.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "Pico-EZmate 6"
+			(at 240.03 46.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "TAPE:Molex_78171-5006"
+			(at 240.03 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "78171-5006"
+			(at 240.03 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "449ec891-491a-4348-8670-903fd2fec83c")
+		)
+		(pin "2"
+			(uuid "d92d1bb7-8288-445a-890e-41114b5414cb")
+		)
+		(pin "3"
+			(uuid "bffc343b-3da7-48f0-8468-54d10e652baf")
+		)
+		(pin "4"
+			(uuid "bd0987de-5e55-42d3-b97b-67bd7360aa20")
+		)
+		(pin "5"
+			(uuid "d95e6b63-ee39-481e-bbf4-5bbcb64f6342")
+		)
+		(pin "6"
+			(uuid "10520e11-95d8-44c7-b858-c7f20ad92bce")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "P2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TAPE:Resistor")
+		(at 269.24 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc97abfc-5b2d-4f62-af13-8039b85116a1")
+		(property "Reference" "R30"
+			(at 269.24 147.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "10K 1%"
+			(at 269.24 150.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 269.24 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC1005F103CS"
+			(at 269.24 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf937db9-b58a-4594-b1c9-4b0795891d73")
+		)
+		(pin "2"
+			(uuid "1812dc7a-381b-4e4c-9f23-bed987cd3db2")
+		)
+		(instances
+			(project "TAPE"
+				(path "/5ab421f0-59e6-440c-8008-c2dfae090cd6/5cdca31f-e8a0-4f51-ad79-4c3fd6d612ad"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
