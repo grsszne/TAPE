@@ -2,6 +2,8 @@
 
 TAPE stands for **Ternary Accelerator for Probability Estimation**. The active KiCad project is [TAPE/TAPE.kicad_pro](TAPE/TAPE.kicad_pro). Use [TAPE/TAPE.kicad_pcb](TAPE/TAPE.kicad_pcb) for “my board” or “the actual board.” The practice board, routing trials, screenshots and spreadsheet in this directory capture earlier work. When project notes conflict with the main PCB, use the saved PCB for part values, footprints, pad assignments, placement and copper. Recompute timing from that geometry. A proposed component, layout or performance figure becomes a board fact only when the corresponding design change or measurement exists.
 
+Commit each completed, verified change as you go. Keep each commit focused on one change and preserve unrelated work in progress.
+
 ## Accelerator architecture
 
 TAPE targets deterministic, low-latency, single-pass inference on a Linux host. Its workloads are ternary encoders, routers, classifiers and structured scoring. Reuse each weight tile across input tokens and execute complete layers on the FPGA. Size buffers for the encoder pass. Autoregressive prose decoding, a growing KV cache and HBM lie outside the design scope.
