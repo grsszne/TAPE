@@ -19,13 +19,13 @@ Pack five base-3 weights from `{-1, 0, +1}` per byte. The 243 valid combinations
 - **Regulators.** U13 (TPSM8287A15BBHRDWR) is the 15 A core module. U2/U3/U11 (TPS62827DMQR) are 4 A buck converters for the 1.8 V auxiliary, 1.5 V DDR and 2.5 V I/O rails, using 0.47 µH inductors L201–L203. U1/U12 (TPS7A8300ARGWR) are 2 A low-noise LDOs assigned to `+1V0_FPGA_MGTAVCC` and `+1V2_FPGA_MGTAVTT`, respectively. U5 (TPS51206DSQR) supplies DDR VTT and VTTREF. U14 (TMP235A2DBZR) senses board temperature. [BOM](TAPE/TAPE.csv) · [Rail design and sequencing](TAPE/Design-review.md)
 - **Service and expansion.** P1 is six-pin Molex Pico-EZmate JTAG. P2 uses the same six-pin connector for AIO1 and AIO2 differential pairs, 3.3 V and ground. J1 is the 20-pin Hirose DF52-20S-0.8H(21), and P4 is the fan connector. MH1/MH2 denote planned heatsink mounts. Their current footprints and MH3 are undrilled placeholders. D1 indicates “Not ready,” D2 indicates power, D5–D8 are green user LEDs, and TP1–TP18 are test points. [BOM](TAPE/TAPE.csv)
 
-The current layout has 12 footprint origins inside the closed board outline. U5, U6, U7, U9, C272 and RN1–RN5 are on the front. R15 (A3 to VTT) and R16 (across CK_P/N) are on the back. The other footprints, including U8, U13, U14, the oscillators and service connectors, are staged outside the outline. Check the latest layout when placement changes. [Main PCB](TAPE/TAPE.kicad_pcb)
+The saved board has 162 footprint origins inside the outline, 56 on the front and 106 on the back. U8 and the power regulators are on the board. X1 and U10 are on the back, with both clocks routed to U7. R9 terminates SYSCLK at the FPGA escape. C24 connects to X1 locally and its 2.5 V feed awaits power routing. U14 and P1–P4 are still staged outside the outline. [Main PCB](TAPE/TAPE.kicad_pcb)
 
 ## Pinout and mechanical constraints
 
 - Preserve the FPGA, DDR3 and M.2 pin assignments from the original schematic. U7 is the XC7A200T-3FBG484E. U6 is the 512 MiB x16 IS43TR16256BL-125KBLI, LCSC C1350468. The 96-ball audit includes net names and FPGA balls. For example, `U6.L3` is the WE ball and connects to `U7.L16`. Write `L3_SIG` when referring to the routing layer. [DDR3 ball map](TAPE/DDR3-pin-check.csv)
 - RN1–RN5 are compact four-element isolated 49.9 Ω termination arrays. Use the element pairing in the project symbol and footprint. An element reassignment needs consistent schematic and PCB connectivity. Keep DDR3 receiver paths and their VTT termination branches identifiable. [Termination schematic](TAPE/DDR3_termination.kicad_sch)
-- The power supply is a redesign. The M-key card retains its custom 80 mm outline, 22 mm ends, 28 mm FPGA section and locked U9 fingers. It targets open slots or adapters with room for the wider section during insertion. The target edge chamfer is 20° with a 0.3 mm tip. Confirm manufacturability and finished thickness with the board house. The design review records original sources, component choices and mechanical details. Its initial placement and DRC counts are historical. [Design review](TAPE/Design-review.md)
+- The power supply is a redesign. The M-key card retains its custom 80 mm outline, 22 mm ends, 26.5 mm FPGA section and locked U9 fingers. It targets open slots or adapters with room for the wider section during insertion. The target edge chamfer is 20° with a 0.3 mm tip. Confirm manufacturability and finished thickness with the board house. The design review records original sources, component choices and mechanical details. Its initial placement and DRC counts are historical. [Design review](TAPE/Design-review.md)
 
 ## Routing and return paths
 
@@ -39,7 +39,7 @@ The project uses an eight-layer, nominal 0.8 mm JLC08081H-1080 stack. The saved 
 
 The BGA through-via preset is 0.35 mm diameter / 0.15 mm drill. Check filling and capping on individual via-in-pad objects. After changing a transition, check the nearby ground stitch, zone refill and ground under the full trace width along its approach. The 0.125 mm L2/L4/L7 rule applies specifically to ground-zone clearance from foreign vias.
 
-Leave at least three trace widths of clear space between adjacent parallel meander legs to limit self-coupling. Provide a nearby ground return via at signal layer changes. The 0.1 and 0.47 µF bypass footprints are currently staged on F.Cu outside the outline. Planned placement is on B.Cu under U7 where the vias allow a short loop. Check capacitor height against the bottom-side M.2 clearance envelope of the intended host.
+Leave at least three trace widths of clear space between adjacent parallel meander legs to limit self-coupling. Provide a nearby ground return via at signal layer changes. FPGA bypass capacitors have rough placements on B.Cu under U7. Check the loop to the assigned supply and ground balls when routing each one. Check capacitor height against the bottom-side M.2 clearance envelope of the intended host.
 
 ## DDR3 timing
 
