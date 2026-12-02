@@ -5671,6 +5671,11 @@
 			(uuid "a8852b47-aed3-40f6-9370-2e638cba97d4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/TAPE.3dshapes/Molex_78171-5006.step"
+			(offset (xyz 3 -2.75 0.25))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -13311,6 +13316,11 @@
 			(uuid "2c8fb8de-e3cd-419b-97c5-0d45c9d50172")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/TAPE.3dshapes/ACES_50207_3pin.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -15414,6 +15424,11 @@
 			(uuid "937654a2-be8d-459b-afbf-38410c9fca5f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/TAPE.3dshapes/Molex_78171-5006.step"
+			(offset (xyz 3 -2.75 0.25))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "TAPE:TI_DMQ0006A"
 		(layer "F.Cu")
@@ -23963,6 +23978,11 @@
 			(uuid "1ea83b4c-6772-4256-bb4d-c728af71251e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/TAPE.3dshapes/TI_RDW0039A.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 -90))
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -25648,7 +25668,7 @@
 			)
 		)
 	)
-	(footprint "Connector_Molex:Molex_Pico-EZmate_78171-0002_1x02-1MP_P1.20mm_Vertical"
+	(footprint "TAPE:Molex_78171-0002"
 		(layer "F.Cu")
 		(uuid "b91fee21-ef72-48a2-ac43-5bfe9d46b7cd")
 		(at 163.696643 128.969749)
@@ -26059,16 +26079,10 @@
 			(uuid "b8512e05-4a1f-416d-b2d9-49378d880f72")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Pico-EZmate_78171-0002_1x02-1MP_P1.20mm_Vertical.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(model "${KIPRJMOD}/TAPE.3dshapes/Molex_78171-0002.step"
+			(offset (xyz 0.6 -2.25 0.25))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
