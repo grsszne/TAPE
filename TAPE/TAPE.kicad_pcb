@@ -12315,12 +12315,12 @@
 			)
 		)
 	)
-	(footprint "Oscillator:Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm"
+	(footprint "TAPE:Abracon_ASDMP_LVDS_2520"
 		(layer "B.Cu")
 		(uuid "7813c30f-c171-4d35-96d0-46560888c972")
 		(at 96.1 87.1)
-		(descr "https://global.kyocera.com/prdct/electro/product/pdf/kt2520_e.pdf")
-		(tags "2.5mm 2mm SMD")
+		(descr "Abracon ASDMP LVDS oscillator, board land pattern from KiCad Kyocera 2520-6Pin. Nominal 3D body and terminals from https://abracon.com/Oscillators/ASDMP.pdf p.10.")
+		(tags "MEMS oscillator LVDS 2520")
 		(property "Reference" "X1"
 			(at -2.4 2.7 0)
 			(layer "B.SilkS")
@@ -12584,16 +12584,10 @@
 			(uuid "d87fdb01-c12b-49b4-b9f5-87d03119947a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(model "${KIPRJMOD}/TAPE.3dshapes/Abracon_ASDMP_LVDS_2520.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
@@ -43504,12 +43498,12 @@
 			)
 		)
 	)
-	(footprint "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
+	(footprint "TAPE:Microchip_DSC1001D_2520"
 		(layer "B.Cu")
 		(uuid "8844f127-e86b-4583-9d43-8f10c8a5c2a9")
 		(at 109.135 76.865 180)
-		(descr "Miniature Crystal Clock Oscillator ECS 2520MV series, https://www.ecsxtal.com/store/pdf/ECS-2520MV.pdf")
-		(tags "Miniature Crystal Clock Oscillator ECS 2520MV series SMD SMT HCMOS")
+		(descr "Microchip DSC1001D MEMS oscillator, board land pattern from KiCad ECS 2520MV. Nominal 3D body and terminals from https://ww1.microchip.com/downloads/en/DeviceDoc/DSC1001%20Datasheet%20MKQBPD05061001-8.pdf p.8.")
+		(tags "MEMS oscillator CMOS 2520")
 		(property "Reference" "U10"
 			(at -2.4 0 90)
 			(layer "B.SilkS")
@@ -43790,16 +43784,10 @@
 			(uuid "72f5c468-e3fe-4669-9c25-59fa5f18d0a6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(model "${KIPRJMOD}/TAPE.3dshapes/Microchip_DSC1001D_2520.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
 		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
