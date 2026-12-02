@@ -94,4 +94,9 @@
 	(fp_line (start -3.40 -2.25) (end 3.40 -2.25) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.40 -2.25) (end 3.40 2.25) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.40 2.25) (end -3.40 2.25) (layer F.CrtYd) (width 0.05))
+	(model "${KIPRJMOD}/TAPE.3dshapes/TI_RDW0039A.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 -90))
+	)
 )
