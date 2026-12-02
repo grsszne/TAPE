@@ -1,0 +1,657 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 505" role="img" aria-label="Top view of DDR3 and FPGA pin escapes with unresolved balls marked and labelled">
+<rect x="0" y="0" width="870" height="505" fill="#fff"/>
+<text x="24" y="35" fill="#28353c" font-family="Arial, sans-serif" font-size="24" font-weight="700">Remaining BGA escapes</text>
+<text x="24" y="59" fill="#28353c" font-family="Arial, sans-serif" font-size="14" font-weight="400">Top view. Orange marks a ball whose local escape is still unresolved.</text>
+<text x="29" y="92" fill="#28353c" font-family="Arial, sans-serif" font-size="18" font-weight="700">U6  ·  DDR3</text>
+<text x="26.0" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">A</text>
+<text x="46.000000000000284" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">B</text>
+<text x="66.00000000000021" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">C</text>
+<text x="86.00000000000014" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">D</text>
+<text x="106.00000000000007" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">E</text>
+<text x="126.0" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">F</text>
+<text x="146.00000000000028" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">G</text>
+<text x="166.00000000000023" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">H</text>
+<text x="186.00000000000014" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">J</text>
+<text x="206.00000000000006" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">K</text>
+<text x="226.0" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">L</text>
+<text x="246.00000000000028" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">M</text>
+<text x="266.0000000000002" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">N</text>
+<text x="286.0000000000001" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">P</text>
+<text x="306.00000000000006" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">R</text>
+<text x="326.0" y="138" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">T</text>
+<text x="11" y="148.0" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">9</text>
+<text x="11" y="167.99999999999994" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">8</text>
+<text x="11" y="187.99999999999986" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">7</text>
+<text x="11" y="267.99999999999994" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">3</text>
+<text x="11" y="287.9999999999999" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">2</text>
+<text x="11" y="307.9999999999998" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">1</text>
+<circle cx="29.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.A1  +1V5_VDDQ</title></circle>
+<circle cx="29.00" cy="285.00" r="2.45" fill="#e4e9ea"><title>U6.A2  DQ13</title></circle>
+<circle cx="29.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.A3  DQ15</title></circle>
+<circle cx="29.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.A7  DQ12</title></circle>
+<circle cx="29.00" cy="165.00" r="2.45" fill="#b4c1c4"><title>U6.A8  +1V5_VDDQ</title></circle>
+<circle cx="29.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.A9  GND_DIGITAL</title></circle>
+<circle cx="49.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.B1  GND_DIGITAL</title></circle>
+<circle cx="49.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.B2  +1V5_VDDQ</title></circle>
+<circle cx="49.00" cy="265.00" r="2.45" fill="#b4c1c4"><title>U6.B3  GND_DIGITAL</title></circle>
+<circle cx="49.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.B7  DQSU_N</title></circle>
+<circle cx="49.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.B8  DQ14</title></circle>
+<circle cx="49.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.B9  GND_DIGITAL</title></circle>
+<circle cx="69.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.C1  +1V5_VDDQ</title></circle>
+<circle cx="69.00" cy="285.00" r="2.45" fill="#e4e9ea"><title>U6.C2  DQ11</title></circle>
+<circle cx="69.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.C3  DQ9</title></circle>
+<circle cx="69.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.C7  DQSU_P</title></circle>
+<circle cx="69.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.C8  DQ10</title></circle>
+<circle cx="69.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.C9  +1V5_VDDQ</title></circle>
+<circle cx="89.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.D1  GND_DIGITAL</title></circle>
+<circle cx="89.00" cy="285.00" r="4.40" fill="#bf5526"><title>U6.D2  +1V5_VDDQ</title></circle>
+<circle cx="89.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.D3  DM1</title></circle>
+<circle cx="89.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.D7  DQ8</title></circle>
+<circle cx="89.00" cy="165.00" r="2.45" fill="#b4c1c4"><title>U6.D8  GND_DIGITAL</title></circle>
+<circle cx="89.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.D9  +1V5_VDDQ</title></circle>
+<circle cx="109.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.E1  GND_DIGITAL</title></circle>
+<circle cx="109.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.E2  GND_DIGITAL</title></circle>
+<circle cx="109.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.E3  DQ0</title></circle>
+<circle cx="109.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.E7  DM0</title></circle>
+<circle cx="109.00" cy="165.00" r="2.45" fill="#b4c1c4"><title>U6.E8  GND_DIGITAL</title></circle>
+<circle cx="109.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.E9  +1V5_VDDQ</title></circle>
+<circle cx="129.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.F1  +1V5_VDDQ</title></circle>
+<circle cx="129.00" cy="285.00" r="2.45" fill="#e4e9ea"><title>U6.F2  DQ2</title></circle>
+<circle cx="129.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.F3  DQSL_P</title></circle>
+<circle cx="129.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.F7  DQ1</title></circle>
+<circle cx="129.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.F8  DQ3</title></circle>
+<circle cx="129.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.F9  GND_DIGITAL</title></circle>
+<circle cx="149.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.G1  GND_DIGITAL</title></circle>
+<circle cx="149.00" cy="285.00" r="2.45" fill="#e4e9ea"><title>U6.G2  DQ6</title></circle>
+<circle cx="149.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.G3  DQSL_N</title></circle>
+<circle cx="149.00" cy="185.00" r="2.45" fill="#b4c1c4"><title>U6.G7  +1V5_VDDQ</title></circle>
+<circle cx="149.00" cy="165.00" r="2.45" fill="#b4c1c4"><title>U6.G8  GND_DIGITAL</title></circle>
+<circle cx="149.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.G9  GND_DIGITAL</title></circle>
+<circle cx="169.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.H1  VTTREF</title></circle>
+<circle cx="169.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.H2  +1V5_VDDQ</title></circle>
+<circle cx="169.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.H3  DQ4</title></circle>
+<circle cx="169.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.H7  DQ7</title></circle>
+<circle cx="169.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.H8  DQ5</title></circle>
+<circle cx="169.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.H9  +1V5_VDDQ</title></circle>
+<circle cx="189.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.J1  +1V5_VDDQ</title></circle>
+<circle cx="189.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.J2  GND_DIGITAL</title></circle>
+<circle cx="189.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.J3  RAS</title></circle>
+<circle cx="189.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.J7  CK_P</title></circle>
+<circle cx="189.00" cy="165.00" r="2.45" fill="#b4c1c4"><title>U6.J8  GND_DIGITAL</title></circle>
+<circle cx="189.00" cy="145.00" r="2.45" fill="#e4e9ea"><title>U6.J9  unconnected-(U6A-CKE1-PadJ9)</title></circle>
+<circle cx="209.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.K1  ODT0</title></circle>
+<circle cx="209.00" cy="285.00" r="4.40" fill="#bf5526"><title>U6.K2  +1V5_VDDQ</title></circle>
+<circle cx="209.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.K3  CAS</title></circle>
+<circle cx="209.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.K7  CK_N</title></circle>
+<circle cx="209.00" cy="165.00" r="4.40" fill="#bf5526"><title>U6.K8  +1V5_VDDQ</title></circle>
+<circle cx="209.00" cy="145.00" r="2.45" fill="#e4e9ea"><title>U6.K9  CKE0</title></circle>
+<circle cx="229.00" cy="305.00" r="2.45" fill="#e4e9ea"><title>U6.L1  unconnected-(U6A-CS1-PadL1)</title></circle>
+<circle cx="229.00" cy="285.00" r="4.40" fill="#bf5526"><title>U6.L2  GND_DIGITAL</title></circle>
+<circle cx="229.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.L3  WE</title></circle>
+<circle cx="229.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.L7  A10</title></circle>
+<circle cx="229.00" cy="165.00" r="4.40" fill="#bf5526"><title>U6.L8  DDR_ZQ</title></circle>
+<circle cx="229.00" cy="145.00" r="2.45" fill="#e4e9ea"><title>U6.L9  unconnected-(U6A-ZQ1-PadL9)</title></circle>
+<circle cx="249.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.M1  GND_DIGITAL</title></circle>
+<circle cx="249.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.M2  BA0</title></circle>
+<circle cx="249.00" cy="265.00" r="2.45" fill="#b4c1c4"><title>U6.M3  BA2</title></circle>
+<circle cx="249.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.M7  A15</title></circle>
+<circle cx="249.00" cy="165.00" r="2.45" fill="#b4c1c4"><title>U6.M8  VTTREF</title></circle>
+<circle cx="249.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.M9  GND_DIGITAL</title></circle>
+<circle cx="269.00" cy="305.00" r="4.40" fill="#bf5526"><title>U6.N1  +1V5_VDDQ</title></circle>
+<circle cx="269.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.N2  A3</title></circle>
+<circle cx="269.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.N3  A0</title></circle>
+<circle cx="269.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.N7  A12</title></circle>
+<circle cx="269.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.N8  BA1</title></circle>
+<circle cx="269.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.N9  +1V5_VDDQ</title></circle>
+<circle cx="289.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.P1  GND_DIGITAL</title></circle>
+<circle cx="289.00" cy="285.00" r="2.45" fill="#e4e9ea"><title>U6.P2  A5</title></circle>
+<circle cx="289.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.P3  A2</title></circle>
+<circle cx="289.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.P7  A1</title></circle>
+<circle cx="289.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.P8  A4</title></circle>
+<circle cx="289.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.P9  GND_DIGITAL</title></circle>
+<circle cx="309.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.R1  +1V5_VDDQ</title></circle>
+<circle cx="309.00" cy="285.00" r="2.45" fill="#e4e9ea"><title>U6.R2  A7</title></circle>
+<circle cx="309.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.R3  A9</title></circle>
+<circle cx="309.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.R7  A11</title></circle>
+<circle cx="309.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.R8  A6</title></circle>
+<circle cx="309.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.R9  +1V5_VDDQ</title></circle>
+<circle cx="329.00" cy="305.00" r="2.45" fill="#b4c1c4"><title>U6.T1  GND_DIGITAL</title></circle>
+<circle cx="329.00" cy="285.00" r="2.45" fill="#b4c1c4"><title>U6.T2  RESET</title></circle>
+<circle cx="329.00" cy="265.00" r="2.45" fill="#e4e9ea"><title>U6.T3  A13</title></circle>
+<circle cx="329.00" cy="185.00" r="2.45" fill="#e4e9ea"><title>U6.T7  A14</title></circle>
+<circle cx="329.00" cy="165.00" r="2.45" fill="#e4e9ea"><title>U6.T8  A8</title></circle>
+<circle cx="329.00" cy="145.00" r="2.45" fill="#b4c1c4"><title>U6.T9  GND_DIGITAL</title></circle>
+<text x="29" y="360" fill="#28353c" font-family="Arial, sans-serif" font-size="14" font-weight="700">Unresolved balls</text>
+<text x="29" y="382" fill="#28353c" font-family="Arial, sans-serif" font-size="14" font-weight="400">B1, C1, D2, F1, H1, K1</text>
+<text x="29" y="402" fill="#28353c" font-family="Arial, sans-serif" font-size="14" font-weight="400">K2, K8, L2, L8, M1, N1</text>
+<text x="435" y="92" fill="#28353c" font-family="Arial, sans-serif" font-size="18" font-weight="700">U7  ·  FPGA</text>
+<text x="432.0" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">A</text>
+<text x="448.8" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">B</text>
+<text x="465.6" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">C</text>
+<text x="482.4" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">D</text>
+<text x="499.2" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">E</text>
+<text x="516.0" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">F</text>
+<text x="532.8" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">G</text>
+<text x="549.6" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">H</text>
+<text x="566.4" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">J</text>
+<text x="583.2" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">K</text>
+<text x="600.0" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">L</text>
+<text x="616.8" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">M</text>
+<text x="633.6" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">N</text>
+<text x="650.4" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">P</text>
+<text x="667.2" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">R</text>
+<text x="684.0" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">T</text>
+<text x="700.8" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">U</text>
+<text x="717.6" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">V</text>
+<text x="734.4000000000001" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">W</text>
+<text x="751.2" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">Y</text>
+<text x="768.0" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">AA</text>
+<text x="784.8" y="103" fill="#28353c" font-family="Arial, sans-serif" font-size="7" font-weight="400">AB</text>
+<text x="417" y="113.0" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">22</text>
+<text x="417" y="129.8" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">21</text>
+<text x="417" y="146.6" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">20</text>
+<text x="417" y="163.4" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">19</text>
+<text x="417" y="180.2" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">18</text>
+<text x="417" y="197.0" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">17</text>
+<text x="417" y="213.8" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">16</text>
+<text x="417" y="230.60000000000002" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">15</text>
+<text x="417" y="247.4" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">14</text>
+<text x="417" y="264.20000000000005" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">13</text>
+<text x="417" y="281.0" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">12</text>
+<text x="417" y="297.8" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">11</text>
+<text x="417" y="314.6" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">10</text>
+<text x="417" y="331.4" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">9</text>
+<text x="417" y="348.20000000000005" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">8</text>
+<text x="417" y="365.0" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">7</text>
+<text x="417" y="381.8" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">6</text>
+<text x="417" y="398.6" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">5</text>
+<text x="417" y="415.40000000000003" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">4</text>
+<text x="417" y="432.2" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">3</text>
+<text x="417" y="449.0" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">2</text>
+<text x="417" y="465.8" fill="#28353c" font-family="Arial, sans-serif" font-size="8" font-weight="400">1</text>
+<circle cx="435.00" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.A1  unconnected-(U7N-IO_L1N_T0_AD4N_35-PadA1)</title></circle>
+<circle cx="435.00" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.A2  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.A3  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.A4  PCIE_TX1_FPGA_P</title></circle>
+<circle cx="435.00" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.A5  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.A6  PCIE_TX0_FPGA_P</title></circle>
+<circle cx="435.00" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.A7  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.A8  PCIE_RX1_P</title></circle>
+<circle cx="435.00" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.A9  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.A10  PCIE_RX0_P</title></circle>
+<circle cx="435.00" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.A11  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.A12  GND_DIGITAL</title></circle>
+<circle cx="435.00" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.A13  unconnected-(U7J-IO_L10P_T1_16-PadA13)</title></circle>
+<circle cx="435.00" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.A14  unconnected-(U7J-IO_L10N_T1_16-PadA14)</title></circle>
+<circle cx="435.00" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.A15  unconnected-(U7J-IO_L9P_T1_DQS_16-PadA15)</title></circle>
+<circle cx="435.00" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.A16  unconnected-(U7J-IO_L9N_T1_DQS_16-PadA16)</title></circle>
+<circle cx="435.00" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.A17  +1V5_VDDQ</title></circle>
+<circle cx="435.00" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.A18  unconnected-(U7J-IO_L17P_T2_16-PadA18)</title></circle>
+<circle cx="435.00" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.A19  DM0</title></circle>
+<circle cx="435.00" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.A20  DQ3</title></circle>
+<circle cx="435.00" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.A21  DQSU_N</title></circle>
+<circle cx="435.00" cy="110.00" r="2.45" fill="#b4c1c4"><title>U7.A22  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.AA1  unconnected-(U7L-IO_L7P_T1_34-PadAA1)</title></circle>
+<circle cx="771.00" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.AA2  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.AA3  unconnected-(U7L-IO_L9N_T1_DQS_34-PadAA3)</title></circle>
+<circle cx="771.00" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.AA4  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.AA5  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.AA6  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.AA7  +2V5_FPGA_IO</title></circle>
+<circle cx="771.00" cy="345.20" r="2.45" fill="#e4e9ea"><title>U7.AA8  unconnected-(U7K-IO_L22P_T3_34-PadAA8)</title></circle>
+<circle cx="771.00" cy="328.40" r="2.45" fill="#e4e9ea"><title>U7.AA9  unconnected-(U7D-IO_L8P_T1_13-PadAA9)</title></circle>
+<circle cx="771.00" cy="311.60" r="2.45" fill="#e4e9ea"><title>U7.AA10  unconnected-(U7D-IO_L9P_T1_DQS_13-PadAA10)</title></circle>
+<circle cx="771.00" cy="294.80" r="2.45" fill="#e4e9ea"><title>U7.AA11  unconnected-(U7D-IO_L9N_T1_DQS_13-PadAA11)</title></circle>
+<circle cx="771.00" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.AA12  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.AA13  GND_DIGITAL</title></circle>
+<circle cx="771.00" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.AA14  unconnected-(U7C-IO_L5N_T0_13-PadAA14)</title></circle>
+<circle cx="771.00" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.AA15  unconnected-(U7C-IO_L4P_T0_13-PadAA15)</title></circle>
+<circle cx="771.00" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.AA16  unconnected-(U7C-IO_L1N_T0_13-PadAA16)</title></circle>
+<circle cx="771.00" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.AA17  +1V8_FPGA_AUX</title></circle>
+<circle cx="771.00" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.AA18  unconnected-(U7E-IO_L17P_T2_A14_D30_14-PadAA18)</title></circle>
+<circle cx="771.00" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.AA19  unconnected-(U7E-IO_L15P_T2_DQS_RDWR_B_14-PadAA19)</title></circle>
+<circle cx="771.00" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.AA20  unconnected-(U7F-IO_L8P_T1_D11_14-PadAA20)</title></circle>
+<circle cx="771.00" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.AA21  unconnected-(U7F-IO_L8N_T1_D12_14-PadAA21)</title></circle>
+<circle cx="771.00" cy="110.00" r="2.45" fill="#b4c1c4"><title>U7.AA22  GND_DIGITAL</title></circle>
+<circle cx="787.80" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.AB1  unconnected-(U7L-IO_L7N_T1_34-PadAB1)</title></circle>
+<circle cx="787.80" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.AB2  unconnected-(U7L-IO_L8N_T1_34-PadAB2)</title></circle>
+<circle cx="787.80" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.AB3  unconnected-(U7L-IO_L8P_T1_34-PadAB3)</title></circle>
+<circle cx="787.80" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.AB4  +2V5_FPGA_IO</title></circle>
+<circle cx="787.80" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.AB5  unconnected-(U7K-IO_L10N_T1_34-PadAB5)</title></circle>
+<circle cx="787.80" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.AB6  unconnected-(U7L-IO_L20N_T3_34-PadAB6)</title></circle>
+<circle cx="787.80" cy="362.00" r="2.45" fill="#e4e9ea"><title>U7.AB7  unconnected-(U7L-IO_L20P_T3_34-PadAB7)</title></circle>
+<circle cx="787.80" cy="345.20" r="2.45" fill="#e4e9ea"><title>U7.AB8  unconnected-(U7K-IO_L22N_T3_34-PadAB8)</title></circle>
+<circle cx="787.80" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.AB9  GND_DIGITAL</title></circle>
+<circle cx="787.80" cy="311.60" r="2.45" fill="#e4e9ea"><title>U7.AB10  unconnected-(U7D-IO_L8N_T1_13-PadAB10)</title></circle>
+<circle cx="787.80" cy="294.80" r="2.45" fill="#e4e9ea"><title>U7.AB11  unconnected-(U7D-IO_L7P_T1_13-PadAB11)</title></circle>
+<circle cx="787.80" cy="278.00" r="2.45" fill="#e4e9ea"><title>U7.AB12  unconnected-(U7D-IO_L7N_T1_13-PadAB12)</title></circle>
+<circle cx="787.80" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.AB13  unconnected-(U7C-IO_L3N_T0_DQS_13-PadAB13)</title></circle>
+<circle cx="787.80" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.AB14  +1V8_FPGA_AUX</title></circle>
+<circle cx="787.80" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.AB15  unconnected-(U7C-IO_L4N_T0_13-PadAB15)</title></circle>
+<circle cx="787.80" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.AB16  unconnected-(U7C-IO_L2P_T0_13-PadAB16)</title></circle>
+<circle cx="787.80" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.AB17  unconnected-(U7C-IO_L2N_T0_13-PadAB17)</title></circle>
+<circle cx="787.80" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.AB18  unconnected-(U7E-IO_L17N_T2_A13_D29_14-PadAB18)</title></circle>
+<circle cx="787.80" cy="160.40" r="2.45" fill="#b4c1c4"><title>U7.AB19  GND_DIGITAL</title></circle>
+<circle cx="787.80" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.AB20  unconnected-(U7E-IO_L15N_T2_DQS_DOUT_CSO_B_14-PadAB20)</title></circle>
+<circle cx="787.80" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.AB21  unconnected-(U7E-IO_L10P_T1_D14_14-PadAB21)</title></circle>
+<circle cx="787.80" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.AB22  unconnected-(U7E-IO_L10N_T1_D15_14-PadAB22)</title></circle>
+<circle cx="451.80" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.B1  unconnected-(U7N-IO_L1P_T0_AD4P_35-PadB1)</title></circle>
+<circle cx="451.80" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.B2  unconnected-(U7N-IO_L2N_T0_AD12N_35-PadB2)</title></circle>
+<circle cx="451.80" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.B3  GND_DIGITAL</title></circle>
+<circle cx="451.80" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.B4  PCIE_TX1_FPGA_N</title></circle>
+<circle cx="451.80" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.B5  +1V2_FPGA_MGTAVTT</title></circle>
+<circle cx="451.80" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.B6  PCIE_TX0_FPGA_N</title></circle>
+<circle cx="451.80" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.B7  +1V2_FPGA_MGTAVTT</title></circle>
+<circle cx="451.80" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.B8  PCIE_RX1_N</title></circle>
+<circle cx="451.80" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.B9  +1V2_FPGA_MGTAVTT</title></circle>
+<circle cx="451.80" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.B10  PCIE_RX0_N</title></circle>
+<circle cx="451.80" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.B11  +1V2_FPGA_MGTAVTT</title></circle>
+<circle cx="451.80" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.B12  GND_DIGITAL</title></circle>
+<circle cx="451.80" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.B13  unconnected-(U7J-IO_L8N_T1_16-PadB13)</title></circle>
+<circle cx="451.80" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.B14  +1V5_VDDQ</title></circle>
+<circle cx="451.80" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.B15  unconnected-(U7J-IO_L7P_T1_16-PadB15)</title></circle>
+<circle cx="451.80" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.B16  unconnected-(U7J-IO_L7N_T1_16-PadB16)</title></circle>
+<circle cx="451.80" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.B17  unconnected-(U7J-IO_L11P_T1_SRCC_16-PadB17)</title></circle>
+<circle cx="451.80" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.B18  unconnected-(U7J-IO_L11N_T1_SRCC_16-PadB18)</title></circle>
+<circle cx="451.80" cy="160.40" r="2.45" fill="#b4c1c4"><title>U7.B19  GND_DIGITAL</title></circle>
+<circle cx="451.80" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.B20  DQ1</title></circle>
+<circle cx="451.80" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.B21  DQSU_P</title></circle>
+<circle cx="451.80" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.B22  DQ14</title></circle>
+<circle cx="468.60" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.C1  +3V3</title></circle>
+<circle cx="468.60" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.C2  unconnected-(U7N-IO_L2P_T0_AD12P_35-PadC2)</title></circle>
+<circle cx="468.60" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.C3  GND_DIGITAL</title></circle>
+<circle cx="468.60" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.C4  +1V2_FPGA_MGTAVTT</title></circle>
+<circle cx="468.60" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.C5  PCIE_TX2_FPGA_P</title></circle>
+<circle cx="468.60" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.C6  GND_DIGITAL</title></circle>
+<circle cx="468.60" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.C7  PCIE_TX3_FPGA_P</title></circle>
+<circle cx="468.60" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.C8  +1V2_FPGA_MGTAVTT</title></circle>
+<circle cx="468.60" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.C9  PCIE_RX3_P</title></circle>
+<circle cx="468.60" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.C10  GND_DIGITAL</title></circle>
+<circle cx="468.60" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.C11  PCIE_RX2_P</title></circle>
+<circle cx="468.60" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.C12  GND_DIGITAL</title></circle>
+<circle cx="468.60" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.C13  unconnected-(U7J-IO_L8P_T1_16-PadC13)</title></circle>
+<circle cx="468.60" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.C14  GND_DIGITAL</title></circle>
+<circle cx="468.60" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.C15  unconnected-(U7J-IO_L3N_T0_DQS_16-PadC15)</title></circle>
+<circle cx="468.60" cy="210.80" r="2.45" fill="#b4c1c4"><title>U7.C16  GND_DIGITAL</title></circle>
+<circle cx="468.60" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.C17  unconnected-(U7J-IO_L12N_T1_MRCC_16-PadC17)</title></circle>
+<circle cx="468.60" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.C18  DQ7</title></circle>
+<circle cx="468.60" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.C19  DQ5</title></circle>
+<circle cx="468.60" cy="143.60" r="2.45" fill="#b4c1c4"><title>U7.C20  VTTREF</title></circle>
+<circle cx="468.60" cy="126.80" r="2.45" fill="#b4c1c4"><title>U7.C21  +1V5_VDDQ</title></circle>
+<circle cx="468.60" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.C22  DQ12</title></circle>
+<circle cx="485.40" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.D1  unconnected-(U7N-IO_L3N_T0_DQS_AD5N_35-PadD1)</title></circle>
+<circle cx="485.40" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.D2  unconnected-(U7N-IO_L4N_T0_35-PadD2)</title></circle>
+<circle cx="485.40" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.D3  GND_DIGITAL</title></circle>
+<circle cx="485.40" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.D4  GND_DIGITAL</title></circle>
+<circle cx="485.40" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.D5  PCIE_TX2_FPGA_N</title></circle>
+<circle cx="485.40" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.D6  +1V0_FPGA_MGTAVCC</title></circle>
+<circle cx="485.40" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.D7  PCIE_TX3_FPGA_N</title></circle>
+<circle cx="485.40" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.D8  GND_DIGITAL</title></circle>
+<circle cx="485.40" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.D9  PCIE_RX3_N</title></circle>
+<circle cx="485.40" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.D10  +1V0_FPGA_MGTAVCC</title></circle>
+<circle cx="485.40" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.D11  PCIE_RX2_N</title></circle>
+<circle cx="485.40" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.D12  GND_DIGITAL</title></circle>
+<circle cx="485.40" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.D13  GND_DIGITAL</title></circle>
+<circle cx="485.40" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.D14  unconnected-(U7J-IO_L6P_T0_16-PadD14)</title></circle>
+<circle cx="485.40" cy="227.60" r="2.45" fill="#b4c1c4"><title>U7.D15  VTTREF</title></circle>
+<circle cx="485.40" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.D16  unconnected-(U7J-IO_L5N_T0_16-PadD16)</title></circle>
+<circle cx="485.40" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.D17  GND_DIGITAL</title></circle>
+<circle cx="485.40" cy="177.20" r="2.45" fill="#b4c1c4"><title>U7.D18  +1V5_VDDQ</title></circle>
+<circle cx="485.40" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.D19  DQ0</title></circle>
+<circle cx="485.40" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.D20  DQ10</title></circle>
+<circle cx="485.40" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.D21  DQ13</title></circle>
+<circle cx="485.40" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.D22  DQ15</title></circle>
+<circle cx="502.20" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.E1  unconnected-(U7N-IO_L3P_T0_DQS_AD5P_35-PadE1)</title></circle>
+<circle cx="502.20" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.E2  unconnected-(U7N-IO_L4P_T0_35-PadE2)</title></circle>
+<circle cx="502.20" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.E3  unconnected-(U7N-IO_L6N_T0_VREF_35-PadE3)</title></circle>
+<circle cx="502.20" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.E4  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.E5  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.E6  PCIE_REFCLK_FPGA_N</title></circle>
+<circle cx="502.20" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.E7  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.E8  +1V0_FPGA_MGTAVCC</title></circle>
+<circle cx="502.20" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.E9  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="311.60" r="2.45" fill="#e4e9ea"><title>U7.E10  unconnected-(U7A-MGTREFCLK1N_216-PadE10)</title></circle>
+<circle cx="502.20" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.E11  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.E12  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.E13  unconnected-(U7J-IO_L4P_T0_16-PadE13)</title></circle>
+<circle cx="502.20" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.E14  unconnected-(U7J-IO_L4N_T0_16-PadE14)</title></circle>
+<circle cx="502.20" cy="227.60" r="2.45" fill="#b4c1c4"><title>U7.E15  +1V5_VDDQ</title></circle>
+<circle cx="502.20" cy="210.80" r="2.45" fill="#b4c1c4"><title>U7.E16  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.E17  unconnected-(U7J-IO_L2N_T0_16-PadE17)</title></circle>
+<circle cx="502.20" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.E18  DQSL_N</title></circle>
+<circle cx="502.20" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.E19  DQ2</title></circle>
+<circle cx="502.20" cy="143.60" r="2.45" fill="#b4c1c4"><title>U7.E20  GND_DIGITAL</title></circle>
+<circle cx="502.20" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.E21  DQ11</title></circle>
+<circle cx="502.20" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.E22  DQ8</title></circle>
+<circle cx="519.00" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.F1  GND_DIGITAL</title></circle>
+<circle cx="519.00" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.F2  +3V3</title></circle>
+<circle cx="519.00" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.F3  unconnected-(U7N-IO_L6P_T0_35-PadF3)</title></circle>
+<circle cx="519.00" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.F4  unconnected-(U7M-IO_0_35-PadF4)</title></circle>
+<circle cx="519.00" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.F5  GND_DIGITAL</title></circle>
+<circle cx="519.00" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.F6  PCIE_REFCLK_FPGA_P</title></circle>
+<circle cx="519.00" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.F7  +1V0_FPGA_MGTAVCC</title></circle>
+<circle cx="519.00" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.F8  MGTRREF</title></circle>
+<circle cx="519.00" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.F9  +1V0_FPGA_MGTAVCC</title></circle>
+<circle cx="519.00" cy="311.60" r="2.45" fill="#e4e9ea"><title>U7.F10  unconnected-(U7A-MGTREFCLK1P_216-PadF10)</title></circle>
+<circle cx="519.00" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.F11  GND_DIGITAL</title></circle>
+<circle cx="519.00" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.F12  +3V3</title></circle>
+<circle cx="519.00" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.F13  unconnected-(U7J-IO_L1P_T0_16-PadF13)</title></circle>
+<circle cx="519.00" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.F14  unconnected-(U7J-IO_L1N_T0_16-PadF14)</title></circle>
+<circle cx="519.00" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.F15  unconnected-(U7J-IO_0_16-PadF15)</title></circle>
+<circle cx="519.00" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.F16  unconnected-(U7J-IO_L2P_T0_16-PadF16)</title></circle>
+<circle cx="519.00" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.F17  GND_DIGITAL</title></circle>
+<circle cx="519.00" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.F18  DQSL_P</title></circle>
+<circle cx="519.00" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.F19  DQ4</title></circle>
+<circle cx="519.00" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.F20  DQ6</title></circle>
+<circle cx="519.00" cy="126.80" r="2.45" fill="#b4c1c4"><title>U7.F21  GND_DIGITAL</title></circle>
+<circle cx="519.00" cy="110.00" r="2.45" fill="#b4c1c4"><title>U7.F22  +1V5_VDDQ</title></circle>
+<circle cx="535.80" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.G1  CLKREQ</title></circle>
+<circle cx="535.80" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.G2  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.G3  LED_A1</title></circle>
+<circle cx="535.80" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.G4  LED_A3</title></circle>
+<circle cx="535.80" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.G5  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.G6  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.G7  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.G8  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.G9  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.G10  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.G11  DONE</title></circle>
+<circle cx="535.80" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.G12  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.G13  unconnected-(U7H-IO_L1N_T0_AD0N_15-PadG13)</title></circle>
+<circle cx="535.80" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.G14  GND_DIGITAL</title></circle>
+<circle cx="535.80" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.G15  unconnected-(U7H-IO_L2P_T0_AD8P_15-PadG15)</title></circle>
+<circle cx="535.80" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.G16  unconnected-(U7H-IO_L2N_T0_AD8N_15-PadG16)</title></circle>
+<circle cx="535.80" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.G17  unconnected-(U7H-IO_L4P_T0_15-PadG17)</title></circle>
+<circle cx="535.80" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.G18  unconnected-(U7H-IO_L4N_T0_15-PadG18)</title></circle>
+<circle cx="535.80" cy="160.40" r="4.40" fill="#bf5526"><title>U7.G19  +1V5_VDDQ</title></circle>
+<circle cx="535.80" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.G20  unconnected-(U7H-IO_L8N_T1_AD10N_15-PadG20)</title></circle>
+<circle cx="535.80" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.G21  DQ9</title></circle>
+<circle cx="535.80" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.G22  DM1</title></circle>
+<circle cx="552.60" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.H1  GND_DIGITAL</title></circle>
+<circle cx="552.60" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.H2  TMON_ADC</title></circle>
+<circle cx="552.60" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.H3  LED_A2</title></circle>
+<circle cx="552.60" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.H4  LED_A4</title></circle>
+<circle cx="552.60" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.H5  AIO1_N</title></circle>
+<circle cx="552.60" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.H6  +3V3</title></circle>
+<circle cx="552.60" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.H7  GND_DIGITAL</title></circle>
+<circle cx="552.60" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.H8  +1V0_FPGA_CORE</title></circle>
+<circle cx="552.60" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.H9  GND_DIGITAL</title></circle>
+<circle cx="552.60" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.H10  +1V0_FPGA_CORE</title></circle>
+<circle cx="552.60" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.H11  GND_DIGITAL</title></circle>
+<circle cx="552.60" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.H12  +1V8_FPGA_AUX</title></circle>
+<circle cx="552.60" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.H13  unconnected-(U7H-IO_L1P_T0_AD0P_15-PadH13)</title></circle>
+<circle cx="552.60" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.H14  unconnected-(U7H-IO_L3N_T0_DQS_AD1N_15-PadH14)</title></circle>
+<circle cx="552.60" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.H15  unconnected-(U7H-IO_L5N_T0_AD9N_15-PadH15)</title></circle>
+<circle cx="552.60" cy="210.80" r="2.45" fill="#b4c1c4"><title>U7.H16  +1V5_VDDQ</title></circle>
+<circle cx="552.60" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.H17  unconnected-(U7H-IO_L6P_T0_15-PadH17)</title></circle>
+<circle cx="552.60" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.H18  unconnected-(U7H-IO_L6N_T0_VREF_15-PadH18)</title></circle>
+<circle cx="552.60" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.H19  SYSCLK_N</title></circle>
+<circle cx="552.60" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.H20  RAS</title></circle>
+<circle cx="552.60" cy="126.80" r="4.40" fill="#bf5526"><title>U7.H21  GND_DIGITAL</title></circle>
+<circle cx="552.60" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.H22  CKE0</title></circle>
+<circle cx="569.40" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.J1  PERST</title></circle>
+<circle cx="569.40" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.J2  AIO2_N</title></circle>
+<circle cx="569.40" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.J3  +3V3</title></circle>
+<circle cx="569.40" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.J4  GND_DIGITAL</title></circle>
+<circle cx="569.40" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.J5  AIO1_P</title></circle>
+<circle cx="569.40" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.J6  unconnected-(U7M-IO_L17N_T2_35-PadJ6)</title></circle>
+<circle cx="569.40" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.J7  +1V0_FPGA_CORE</title></circle>
+<circle cx="569.40" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.J8  GND_DIGITAL</title></circle>
+<circle cx="569.40" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.J9  +1V0_FPGA_CORE</title></circle>
+<circle cx="569.40" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.J10  GND_DIGITAL</title></circle>
+<circle cx="569.40" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.J11  +1V0_FPGA_CORE</title></circle>
+<circle cx="569.40" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.J12  GND_DIGITAL</title></circle>
+<circle cx="569.40" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.J13  +1V5_VDDQ</title></circle>
+<circle cx="569.40" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.J14  unconnected-(U7H-IO_L3P_T0_DQS_AD1P_15-PadJ14)</title></circle>
+<circle cx="569.40" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.J15  unconnected-(U7H-IO_L5P_T0_AD9P_15-PadJ15)</title></circle>
+<circle cx="569.40" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.J16  unconnected-(U7H-IO_0_15-PadJ16)</title></circle>
+<circle cx="569.40" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.J17  CK_N</title></circle>
+<circle cx="569.40" cy="177.20" r="2.45" fill="#b4c1c4"><title>U7.J18  GND_DIGITAL</title></circle>
+<circle cx="569.40" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.J19  SYSCLK_P</title></circle>
+<circle cx="569.40" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.J20  BA1</title></circle>
+<circle cx="569.40" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.J21  A10</title></circle>
+<circle cx="569.40" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.J22  A15</title></circle>
+<circle cx="586.20" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.K1  unconnected-(U7N-IO_L7P_T1_AD6P_35-PadK1)</title></circle>
+<circle cx="586.20" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.K2  AIO2_P</title></circle>
+<circle cx="586.20" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.K3  unconnected-(U7M-IO_L14N_T2_SRCC_35-PadK3)</title></circle>
+<circle cx="586.20" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.K4  unconnected-(U7M-IO_L13P_T2_MRCC_35-PadK4)</title></circle>
+<circle cx="586.20" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.K5  GND_DIGITAL</title></circle>
+<circle cx="586.20" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.K6  unconnected-(U7M-IO_L17P_T2_35-PadK6)</title></circle>
+<circle cx="586.20" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.K7  GND_DIGITAL</title></circle>
+<circle cx="586.20" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.K8  +1V0_FPGA_CORE</title></circle>
+<circle cx="586.20" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.K9  GND_DIGITAL</title></circle>
+<circle cx="586.20" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.K10  +1V8_FPGA_AUX</title></circle>
+<circle cx="586.20" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.K11  GND_DIGITAL</title></circle>
+<circle cx="586.20" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.K12  +1V8_FPGA_AUX</title></circle>
+<circle cx="586.20" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.K13  GND_DIGITAL</title></circle>
+<circle cx="586.20" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.K14  unconnected-(U7H-IO_L19N_T3_A21_VREF_15-PadK14)</title></circle>
+<circle cx="586.20" cy="227.60" r="2.45" fill="#b4c1c4"><title>U7.K15  GND_DIGITAL</title></circle>
+<circle cx="586.20" cy="210.80" r="2.45" fill="#b4c1c4"><title>U7.K16  RESET</title></circle>
+<circle cx="586.20" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.K17  CK_P</title></circle>
+<circle cx="586.20" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.K18  CAS</title></circle>
+<circle cx="586.20" cy="160.40" r="4.40" fill="#bf5526"><title>U7.K19  ODT0</title></circle>
+<circle cx="586.20" cy="143.60" r="4.40" fill="#bf5526"><title>U7.K20  +1V5_VDDQ</title></circle>
+<circle cx="586.20" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.K21  A4</title></circle>
+<circle cx="586.20" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.K22  A12</title></circle>
+<circle cx="603.00" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.L1  GND_DIGITAL</title></circle>
+<circle cx="603.00" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.L2  GND_DIGITAL</title></circle>
+<circle cx="603.00" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.L3  unconnected-(U7M-IO_L14P_T2_SRCC_35-PadL3)</title></circle>
+<circle cx="603.00" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.L4  unconnected-(U7M-IO_L18N_T2_35-PadL4)</title></circle>
+<circle cx="603.00" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.L5  unconnected-(U7M-IO_L18P_T2_35-PadL5)</title></circle>
+<circle cx="603.00" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.L6  unconnected-(U7M-IO_25_35-PadL6)</title></circle>
+<circle cx="603.00" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.L7  +1V0_FPGA_CORE</title></circle>
+<circle cx="603.00" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.L8  GND_DIGITAL</title></circle>
+<circle cx="603.00" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.L9  GND_DIGITAL</title></circle>
+<circle cx="603.00" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.L10  GND_DIGITAL</title></circle>
+<circle cx="603.00" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.L11  +1V0_FPGA_CORE</title></circle>
+<circle cx="603.00" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.L12  SPI_CLK</title></circle>
+<circle cx="603.00" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.L13  unconnected-(U7H-IO_L20N_T3_A19_15-PadL13)</title></circle>
+<circle cx="603.00" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.L14  GND_DIGITAL</title></circle>
+<circle cx="603.00" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.L15  unconnected-(U7H-IO_L22N_T3_A16_15-PadL15)</title></circle>
+<circle cx="603.00" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.L16  WE</title></circle>
+<circle cx="603.00" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.L17  +1V5_VDDQ</title></circle>
+<circle cx="603.00" cy="177.20" r="2.45" fill="#b4c1c4"><title>U7.L18  A3</title></circle>
+<circle cx="603.00" cy="160.40" r="2.45" fill="#b4c1c4"><title>U7.L19  BA0</title></circle>
+<circle cx="603.00" cy="143.60" r="2.45" fill="#b4c1c4"><title>U7.L20  BA2</title></circle>
+<circle cx="603.00" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.L21  A1</title></circle>
+<circle cx="603.00" cy="110.00" r="4.40" fill="#bf5526"><title>U7.L22  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.M1  M2_LED</title></circle>
+<circle cx="619.80" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.M2  unconnected-(U7M-IO_L16N_T2_35-PadM2)</title></circle>
+<circle cx="619.80" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.M3  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.M4  +3V3</title></circle>
+<circle cx="619.80" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.M5  unconnected-(U7N-IO_L23N_T3_35-PadM5)</title></circle>
+<circle cx="619.80" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.M6  unconnected-(U7N-IO_L23P_T3_35-PadM6)</title></circle>
+<circle cx="619.80" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.M7  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.M8  +1V0_FPGA_CORE</title></circle>
+<circle cx="619.80" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.M9  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.M10  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.M11  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.M12  +1V8_FPGA_AUX</title></circle>
+<circle cx="619.80" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.M13  unconnected-(U7H-IO_L20P_T3_A20_15-PadM13)</title></circle>
+<circle cx="619.80" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.M14  +3V3</title></circle>
+<circle cx="619.80" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.M15  A0</title></circle>
+<circle cx="619.80" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.M16  A2</title></circle>
+<circle cx="619.80" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.M17  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.M18  A5</title></circle>
+<circle cx="619.80" cy="160.40" r="2.45" fill="#b4c1c4"><title>U7.M19  GND_DIGITAL</title></circle>
+<circle cx="619.80" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.M20  A8</title></circle>
+<circle cx="619.80" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.M21  A6</title></circle>
+<circle cx="619.80" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.M22  A11</title></circle>
+<circle cx="636.60" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.N1  +3V3</title></circle>
+<circle cx="636.60" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.N2  GND_DIGITAL</title></circle>
+<circle cx="636.60" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.N3  unconnected-(U7N-IO_L19N_T3_VREF_35-PadN3)</title></circle>
+<circle cx="636.60" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.N4  unconnected-(U7N-IO_L19P_T3_35-PadN4)</title></circle>
+<circle cx="636.60" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.N5  unconnected-(U7N-IO_L24N_T3_35-PadN5)</title></circle>
+<circle cx="636.60" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.N6  GND_DIGITAL</title></circle>
+<circle cx="636.60" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.N7  +1V0_FPGA_CORE</title></circle>
+<circle cx="636.60" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.N8  GND_DIGITAL</title></circle>
+<circle cx="636.60" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.N9  GND_DIGITAL</title></circle>
+<circle cx="636.60" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.N10  GND_DIGITAL</title></circle>
+<circle cx="636.60" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.N11  +1V0_FPGA_CORE</title></circle>
+<circle cx="636.60" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.N12  PROGRAM_B</title></circle>
+<circle cx="636.60" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.N13  unconnected-(U7F-IO_L23P_T3_A03_D19_14-PadN13)</title></circle>
+<circle cx="636.60" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.N14  unconnected-(U7F-IO_L23N_T3_A02_D18_14-PadN14)</title></circle>
+<circle cx="636.60" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.N15  unconnected-(U7E-IO_25_14-PadN15)</title></circle>
+<circle cx="636.60" cy="210.80" r="2.45" fill="#b4c1c4"><title>U7.N16  GND_DIGITAL</title></circle>
+<circle cx="636.60" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.N17  unconnected-(U7F-IO_L21P_T3_DQS_14-PadN17)</title></circle>
+<circle cx="636.60" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.N18  A13</title></circle>
+<circle cx="636.60" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.N19  A9</title></circle>
+<circle cx="636.60" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.N20  A7</title></circle>
+<circle cx="636.60" cy="126.80" r="4.40" fill="#bf5526"><title>U7.N21  +1V5_VDDQ</title></circle>
+<circle cx="636.60" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.N22  A14</title></circle>
+<circle cx="653.40" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.P1  unconnected-(U7N-IO_L20N_T3_35-PadP1)</title></circle>
+<circle cx="653.40" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.P2  unconnected-(U7N-IO_L22P_T3_35-PadP2)</title></circle>
+<circle cx="653.40" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.P3  GND_DIGITAL</title></circle>
+<circle cx="653.40" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.P4  unconnected-(U7N-IO_L21N_T3_DQS_35-PadP4)</title></circle>
+<circle cx="653.40" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.P5  unconnected-(U7N-IO_L21P_T3_DQS_35-PadP5)</title></circle>
+<circle cx="653.40" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.P6  unconnected-(U7N-IO_L24P_T3_35-PadP6)</title></circle>
+<circle cx="653.40" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.P7  GND_DIGITAL</title></circle>
+<circle cx="653.40" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.P8  +1V0_FPGA_CORE</title></circle>
+<circle cx="653.40" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.P9  GND_DIGITAL</title></circle>
+<circle cx="653.40" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.P10  +1V0_FPGA_CORE</title></circle>
+<circle cx="653.40" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.P11  GND_DIGITAL</title></circle>
+<circle cx="653.40" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.P12  +1V8_FPGA_AUX</title></circle>
+<circle cx="653.40" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.P13  GND_DIGITAL</title></circle>
+<circle cx="653.40" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.P14  unconnected-(U7F-IO_L19P_T3_A10_D26_14-PadP14)</title></circle>
+<circle cx="653.40" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.P15  unconnected-(U7F-IO_L22P_T3_A05_D21_14-PadP15)</title></circle>
+<circle cx="653.40" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.P16  unconnected-(U7F-IO_L24P_T3_A01_D17_14-PadP16)</title></circle>
+<circle cx="653.40" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.P17  unconnected-(U7F-IO_L21N_T3_DQS_A06_D22_14-PadP17)</title></circle>
+<circle cx="653.40" cy="177.20" r="2.45" fill="#b4c1c4"><title>U7.P18  +3V3</title></circle>
+<circle cx="653.40" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.P19  unconnected-(U7F-IO_L5P_T0_D06_14-PadP19)</title></circle>
+<circle cx="653.40" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.P20  unconnected-(U7E-IO_0_14-PadP20)</title></circle>
+<circle cx="653.40" cy="126.80" r="2.45" fill="#b4c1c4"><title>U7.P21  SPI_D2</title></circle>
+<circle cx="653.40" cy="110.00" r="2.45" fill="#b4c1c4"><title>U7.P22  SPI_D0</title></circle>
+<circle cx="670.20" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.R1  unconnected-(U7N-IO_L20P_T3_35-PadR1)</title></circle>
+<circle cx="670.20" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.R2  unconnected-(U7L-IO_L3N_T0_DQS_34-PadR2)</title></circle>
+<circle cx="670.20" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.R3  unconnected-(U7L-IO_L3P_T0_DQS_34-PadR3)</title></circle>
+<circle cx="670.20" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.R4  GND_DIGITAL</title></circle>
+<circle cx="670.20" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.R5  +2V5_FPGA_IO</title></circle>
+<circle cx="670.20" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.R6  unconnected-(U7L-IO_L17P_T2_34-PadR6)</title></circle>
+<circle cx="670.20" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.R7  +1V0_FPGA_CORE</title></circle>
+<circle cx="670.20" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.R8  GND_DIGITAL</title></circle>
+<circle cx="670.20" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.R9  +1V0_FPGA_CORE</title></circle>
+<circle cx="670.20" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.R10  GND_DIGITAL</title></circle>
+<circle cx="670.20" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.R11  +1V8_FPGA_AUX</title></circle>
+<circle cx="670.20" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.R12  GND_DIGITAL</title></circle>
+<circle cx="670.20" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.R13  TDI</title></circle>
+<circle cx="670.20" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.R14  unconnected-(U7E-IO_L19N_T3_A09_D25_VREF_14-PadR14)</title></circle>
+<circle cx="670.20" cy="227.60" r="2.45" fill="#b4c1c4"><title>U7.R15  +3V3</title></circle>
+<circle cx="670.20" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.R16  unconnected-(U7F-IO_L22N_T3_A04_D20_14-PadR16)</title></circle>
+<circle cx="670.20" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.R17  unconnected-(U7F-IO_L24N_T3_A00_D16_14-PadR17)</title></circle>
+<circle cx="670.20" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.R18  unconnected-(U7F-IO_L20P_T3_A08_D24_14-PadR18)</title></circle>
+<circle cx="670.20" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.R19  unconnected-(U7F-IO_L5N_T0_D07_14-PadR19)</title></circle>
+<circle cx="670.20" cy="143.60" r="2.45" fill="#b4c1c4"><title>U7.R20  GND_DIGITAL</title></circle>
+<circle cx="670.20" cy="126.80" r="2.45" fill="#b4c1c4"><title>U7.R21  SPI_D3</title></circle>
+<circle cx="670.20" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.R22  SPI_D1</title></circle>
+<circle cx="687.00" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.T1  GND_DIGITAL</title></circle>
+<circle cx="687.00" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.T2  +2V5_FPGA_IO</title></circle>
+<circle cx="687.00" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.T3  unconnected-(U7K-IO_0_34-PadT3)</title></circle>
+<circle cx="687.00" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.T4  unconnected-(U7K-IO_L13N_T2_MRCC_34-PadT4)</title></circle>
+<circle cx="687.00" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.T5  unconnected-(U7K-IO_L14P_T2_SRCC_34-PadT5)</title></circle>
+<circle cx="687.00" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.T6  unconnected-(U7K-IO_L17N_T2_34-PadT6)</title></circle>
+<circle cx="687.00" cy="362.00" r="2.45" fill="#b4c1c4"><title>U7.T7  GND_DIGITAL</title></circle>
+<circle cx="687.00" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.T8  +1V0_FPGA_CORE</title></circle>
+<circle cx="687.00" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.T9  GND_DIGITAL</title></circle>
+<circle cx="687.00" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.T10  +1V0_FPGA_CORE</title></circle>
+<circle cx="687.00" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.T11  GND_DIGITAL</title></circle>
+<circle cx="687.00" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.T12  +3V3</title></circle>
+<circle cx="687.00" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.T13  TMS</title></circle>
+<circle cx="687.00" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.T14  unconnected-(U7C-IO_L15P_T2_DQS_13-PadT14)</title></circle>
+<circle cx="687.00" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.T15  unconnected-(U7C-IO_L15N_T2_DQS_13-PadT15)</title></circle>
+<circle cx="687.00" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.T16  unconnected-(U7C-IO_L17P_T2_13-PadT16)</title></circle>
+<circle cx="687.00" cy="194.00" r="2.45" fill="#b4c1c4"><title>U7.T17  GND_DIGITAL</title></circle>
+<circle cx="687.00" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.T18  unconnected-(U7F-IO_L20N_T3_A07_D23_14-PadT18)</title></circle>
+<circle cx="687.00" cy="160.40" r="2.45" fill="#b4c1c4"><title>U7.T19  SPI_CS</title></circle>
+<circle cx="687.00" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.T20  unconnected-(U7F-IO_L6N_T0_D08_VREF_14-PadT20)</title></circle>
+<circle cx="687.00" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.T21  unconnected-(U7F-IO_L4P_T0_D04_14-PadT21)</title></circle>
+<circle cx="687.00" cy="110.00" r="2.45" fill="#b4c1c4"><title>U7.T22  +3V3</title></circle>
+<circle cx="703.80" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.U1  unconnected-(U7L-IO_L1N_T0_34-PadU1)</title></circle>
+<circle cx="703.80" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.U2  unconnected-(U7L-IO_L2P_T0_34-PadU2)</title></circle>
+<circle cx="703.80" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.U3  unconnected-(U7L-IO_L6P_T0_34-PadU3)</title></circle>
+<circle cx="703.80" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.U4  GND_DIGITAL</title></circle>
+<circle cx="703.80" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.U5  unconnected-(U7K-IO_L14N_T2_SRCC_34-PadU5)</title></circle>
+<circle cx="703.80" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.U6  unconnected-(U7K-IO_L16P_T2_34-PadU6)</title></circle>
+<circle cx="703.80" cy="362.00" r="2.45" fill="#e4e9ea"><title>U7.U7  unconnected-(U7K-IO_25_34-PadU7)</title></circle>
+<circle cx="703.80" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.U8  +3V3</title></circle>
+<circle cx="703.80" cy="328.40" r="2.45" fill="#b4c1c4"><title>U7.U9  GND_DIGITAL</title></circle>
+<circle cx="703.80" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.U10  GND_DIGITAL</title></circle>
+<circle cx="703.80" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.U11  +3V3</title></circle>
+<circle cx="703.80" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.U12  INIT_B</title></circle>
+<circle cx="703.80" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.U13  TDO</title></circle>
+<circle cx="703.80" cy="244.40" r="2.45" fill="#b4c1c4"><title>U7.U14  GND_DIGITAL</title></circle>
+<circle cx="703.80" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.U15  unconnected-(U7C-IO_L14P_T2_SRCC_13-PadU15)</title></circle>
+<circle cx="703.80" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.U16  unconnected-(U7C-IO_L17N_T2_13-PadU16)</title></circle>
+<circle cx="703.80" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.U17  unconnected-(U7E-IO_L18P_T2_A12_D28_14-PadU17)</title></circle>
+<circle cx="703.80" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.U18  unconnected-(U7E-IO_L18N_T2_A11_D27_14-PadU18)</title></circle>
+<circle cx="703.80" cy="160.40" r="2.45" fill="#b4c1c4"><title>U7.U19  +3V3</title></circle>
+<circle cx="703.80" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.U20  unconnected-(U7E-IO_L11P_T1_SRCC_14-PadU20)</title></circle>
+<circle cx="703.80" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.U21  unconnected-(U7F-IO_L4N_T0_D05_14-PadU21)</title></circle>
+<circle cx="703.80" cy="110.00" r="2.45" fill="#b4c1c4"><title>U7.U22  +3V3</title></circle>
+<circle cx="720.60" cy="462.80" r="2.45" fill="#b4c1c4"><title>U7.V1  GND_DIGITAL</title></circle>
+<circle cx="720.60" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.V2  unconnected-(U7L-IO_L2N_T0_34-PadV2)</title></circle>
+<circle cx="720.60" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.V3  unconnected-(U7L-IO_L6N_T0_VREF_34-PadV3)</title></circle>
+<circle cx="720.60" cy="412.40" r="2.45" fill="#b4c1c4"><title>U7.V4  GND_DIGITAL</title></circle>
+<circle cx="720.60" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.V5  GND_DIGITAL</title></circle>
+<circle cx="720.60" cy="378.80" r="2.45" fill="#b4c1c4"><title>U7.V6  +2V5_FPGA_IO</title></circle>
+<circle cx="720.60" cy="362.00" r="2.45" fill="#e4e9ea"><title>U7.V7  unconnected-(U7L-IO_L19P_T3_34-PadV7)</title></circle>
+<circle cx="720.60" cy="345.20" r="2.45" fill="#e4e9ea"><title>U7.V8  unconnected-(U7K-IO_L21N_T3_DQS_34-PadV8)</title></circle>
+<circle cx="720.60" cy="328.40" r="2.45" fill="#e4e9ea"><title>U7.V9  unconnected-(U7K-IO_L21P_T3_DQS_34-PadV9)</title></circle>
+<circle cx="720.60" cy="311.60" r="2.45" fill="#e4e9ea"><title>U7.V10  unconnected-(U7C-IO_L10P_T1_13-PadV10)</title></circle>
+<circle cx="720.60" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.V11  GND_DIGITAL</title></circle>
+<circle cx="720.60" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.V12  TCK</title></circle>
+<circle cx="720.60" cy="261.20" r="2.45" fill="#e4e9ea"><title>U7.V13  unconnected-(U7C-IO_L13P_T2_MRCC_13-PadV13)</title></circle>
+<circle cx="720.60" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.V14  unconnected-(U7C-IO_L13N_T2_MRCC_13-PadV14)</title></circle>
+<circle cx="720.60" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.V15  unconnected-(U7C-IO_L14N_T2_SRCC_13-PadV15)</title></circle>
+<circle cx="720.60" cy="210.80" r="2.45" fill="#b4c1c4"><title>U7.V16  +1V8_FPGA_AUX</title></circle>
+<circle cx="720.60" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.V17  unconnected-(U7E-IO_L16P_T2_CSI_B_14-PadV17)</title></circle>
+<circle cx="720.60" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.V18  unconnected-(U7E-IO_L14P_T2_SRCC_14-PadV18)</title></circle>
+<circle cx="720.60" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.V19  unconnected-(U7E-IO_L14N_T2_SRCC_14-PadV19)</title></circle>
+<circle cx="720.60" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.V20  unconnected-(U7E-IO_L11N_T1_SRCC_14-PadV20)</title></circle>
+<circle cx="720.60" cy="126.80" r="2.45" fill="#b4c1c4"><title>U7.V21  GND_DIGITAL</title></circle>
+<circle cx="720.60" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.V22  CLK90</title></circle>
+<circle cx="737.40" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.W1  unconnected-(U7L-IO_L5P_T0_34-PadW1)</title></circle>
+<circle cx="737.40" cy="446.00" r="2.45" fill="#b4c1c4"><title>U7.W2  GND_DIGITAL</title></circle>
+<circle cx="737.40" cy="429.20" r="2.45" fill="#b4c1c4"><title>U7.W3  +2V5_FPGA_IO</title></circle>
+<circle cx="737.40" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.W4  unconnected-(U7K-IO_L12N_T1_MRCC_34-PadW4)</title></circle>
+<circle cx="737.40" cy="395.60" r="2.45" fill="#e4e9ea"><title>U7.W5  unconnected-(U7K-IO_L15N_T2_DQS_34-PadW5)</title></circle>
+<circle cx="737.40" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.W6  unconnected-(U7K-IO_L15P_T2_DQS_34-PadW6)</title></circle>
+<circle cx="737.40" cy="362.00" r="2.45" fill="#e4e9ea"><title>U7.W7  unconnected-(U7L-IO_L19N_T3_VREF_34-PadW7)</title></circle>
+<circle cx="737.40" cy="345.20" r="2.45" fill="#b4c1c4"><title>U7.W8  GND_DIGITAL</title></circle>
+<circle cx="737.40" cy="328.40" r="2.45" fill="#e4e9ea"><title>U7.W9  unconnected-(U7K-IO_L24P_T3_34-PadW9)</title></circle>
+<circle cx="737.40" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.W10  GND_DIGITAL</title></circle>
+<circle cx="737.40" cy="294.80" r="2.45" fill="#e4e9ea"><title>U7.W11  unconnected-(U7C-IO_L12P_T1_MRCC_13-PadW11)</title></circle>
+<circle cx="737.40" cy="278.00" r="2.45" fill="#e4e9ea"><title>U7.W12  unconnected-(U7C-IO_L12N_T1_MRCC_13-PadW12)</title></circle>
+<circle cx="737.40" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.W13  +1V8_FPGA_AUX</title></circle>
+<circle cx="737.40" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.W14  unconnected-(U7D-IO_L6P_T0_13-PadW14)</title></circle>
+<circle cx="737.40" cy="227.60" r="2.45" fill="#e4e9ea"><title>U7.W15  unconnected-(U7C-IO_L16P_T2_13-PadW15)</title></circle>
+<circle cx="737.40" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.W16  unconnected-(U7C-IO_L16N_T2_13-PadW16)</title></circle>
+<circle cx="737.40" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.W17  unconnected-(U7E-IO_L16N_T2_A15_D31_14-PadW17)</title></circle>
+<circle cx="737.40" cy="177.20" r="2.45" fill="#b4c1c4"><title>U7.W18  GND_DIGITAL</title></circle>
+<circle cx="737.40" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.W19  unconnected-(U7E-IO_L12P_T1_MRCC_14-PadW19)</title></circle>
+<circle cx="737.40" cy="143.60" r="2.45" fill="#e4e9ea"><title>U7.W20  unconnected-(U7E-IO_L12N_T1_MRCC_14-PadW20)</title></circle>
+<circle cx="737.40" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.W21  unconnected-(U7F-IO_L7P_T1_D09_14-PadW21)</title></circle>
+<circle cx="737.40" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.W22  unconnected-(U7F-IO_L7N_T1_D10_14-PadW22)</title></circle>
+<circle cx="754.20" cy="462.80" r="2.45" fill="#e4e9ea"><title>U7.Y1  unconnected-(U7L-IO_L5N_T0_34-PadY1)</title></circle>
+<circle cx="754.20" cy="446.00" r="2.45" fill="#e4e9ea"><title>U7.Y2  unconnected-(U7L-IO_L4N_T0_34-PadY2)</title></circle>
+<circle cx="754.20" cy="429.20" r="2.45" fill="#e4e9ea"><title>U7.Y3  unconnected-(U7L-IO_L9P_T1_DQS_34-PadY3)</title></circle>
+<circle cx="754.20" cy="412.40" r="2.45" fill="#e4e9ea"><title>U7.Y4  unconnected-(U7K-IO_L11P_T1_SRCC_34-PadY4)</title></circle>
+<circle cx="754.20" cy="395.60" r="2.45" fill="#b4c1c4"><title>U7.Y5  GND_DIGITAL</title></circle>
+<circle cx="754.20" cy="378.80" r="2.45" fill="#e4e9ea"><title>U7.Y6  unconnected-(U7L-IO_L18P_T2_34-PadY6)</title></circle>
+<circle cx="754.20" cy="362.00" r="2.45" fill="#e4e9ea"><title>U7.Y7  unconnected-(U7K-IO_L23N_T3_34-PadY7)</title></circle>
+<circle cx="754.20" cy="345.20" r="2.45" fill="#e4e9ea"><title>U7.Y8  unconnected-(U7K-IO_L23P_T3_34-PadY8)</title></circle>
+<circle cx="754.20" cy="328.40" r="2.45" fill="#e4e9ea"><title>U7.Y9  unconnected-(U7K-IO_L24N_T3_34-PadY9)</title></circle>
+<circle cx="754.20" cy="311.60" r="2.45" fill="#b4c1c4"><title>U7.Y10  +1V8_FPGA_AUX</title></circle>
+<circle cx="754.20" cy="294.80" r="2.45" fill="#b4c1c4"><title>U7.Y11  SMB_CLK</title></circle>
+<circle cx="754.20" cy="278.00" r="2.45" fill="#b4c1c4"><title>U7.Y12  SMB_DATA</title></circle>
+<circle cx="754.20" cy="261.20" r="2.45" fill="#b4c1c4"><title>U7.Y13  SMB_ALERT</title></circle>
+<circle cx="754.20" cy="244.40" r="2.45" fill="#e4e9ea"><title>U7.Y14  unconnected-(U7C-IO_L6N_T0_VREF_13-PadY14)</title></circle>
+<circle cx="754.20" cy="227.60" r="2.45" fill="#b4c1c4"><title>U7.Y15  GND_DIGITAL</title></circle>
+<circle cx="754.20" cy="210.80" r="2.45" fill="#e4e9ea"><title>U7.Y16  unconnected-(U7C-IO_L1P_T0_13-PadY16)</title></circle>
+<circle cx="754.20" cy="194.00" r="2.45" fill="#e4e9ea"><title>U7.Y17  unconnected-(U7C-IO_0_13-PadY17)</title></circle>
+<circle cx="754.20" cy="177.20" r="2.45" fill="#e4e9ea"><title>U7.Y18  unconnected-(U7E-IO_L13P_T2_MRCC_14-PadY18)</title></circle>
+<circle cx="754.20" cy="160.40" r="2.45" fill="#e4e9ea"><title>U7.Y19  unconnected-(U7E-IO_L13N_T2_MRCC_14-PadY19)</title></circle>
+<circle cx="754.20" cy="143.60" r="2.45" fill="#b4c1c4"><title>U7.Y20  +3V3</title></circle>
+<circle cx="754.20" cy="126.80" r="2.45" fill="#e4e9ea"><title>U7.Y21  unconnected-(U7F-IO_L9P_T1_DQS_14-PadY21)</title></circle>
+<circle cx="754.20" cy="110.00" r="2.45" fill="#e4e9ea"><title>U7.Y22  unconnected-(U7F-IO_L9N_T1_DQS_D13_14-PadY22)</title></circle>
+<text x="435" y="477" fill="#28353c" font-family="Arial, sans-serif" font-size="14" font-weight="400">G19, H21, K19, K20, L22, N21</text>
+</svg>
